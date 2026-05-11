@@ -1,0 +1,981 @@
+sticker_id,number,name,team,section,rarity,album,kind,front_hint,back_hint,source_url
+panini_world_cup_2026__00,00,Panini Logo - We Are Panini,Panini,Panini,foil,Panini FIFA World Cup 2026,panini logo,Panini Logo - We Are Panini,00,https://scanini.app/teams/panini
+panini_world_cup_2026__alg_1,ALG 1,Team Logo,ALG,Algeria,foil,Panini FIFA World Cup 2026,team logo,Team Logo,ALG 1,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_10,ALG 10,Hicham Boudaoui,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Hicham Boudaoui,ALG 10,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_11,ALG 11,Ramiz Zerrouki,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Ramiz Zerrouki,ALG 11,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_12,ALG 12,Nabil Bentalab,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Nabil Bentalab,ALG 12,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_13,ALG 13,Team Photo,ALG,Algeria,standard,Panini FIFA World Cup 2026,team photo,Team Photo,ALG 13,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_14,ALG 14,Farés Chaibi,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Farés Chaibi,ALG 14,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_15,ALG 15,Riyad Mahrez,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Riyad Mahrez,ALG 15,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_16,ALG 16,Said Benrahma,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Said Benrahma,ALG 16,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_17,ALG 17,Anis Hadj Moussa,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Anis Hadj Moussa,ALG 17,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_18,ALG 18,Amine Gouiri,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Amine Gouiri,ALG 18,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_19,ALG 19,Baghdad Bounedjah,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Baghdad Bounedjah,ALG 19,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_2,ALG 2,Alexis Guendouz,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Alexis Guendouz,ALG 2,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_20,ALG 20,Mohammed Amoura,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Mohammed Amoura,ALG 20,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_3,ALG 3,Ramy Bensebaini,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Ramy Bensebaini,ALG 3,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_4,ALG 4,Youcef Atal,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Youcef Atal,ALG 4,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_5,ALG 5,Rayan Aït-Nouri,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Rayan Aït-Nouri,ALG 5,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_6,ALG 6,Mohamed Amine Tougai,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Mohamed Amine Tougai,ALG 6,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_7,ALG 7,Aïssa Mandi,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Aïssa Mandi,ALG 7,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_8,ALG 8,Ismael Bennacer,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Ismael Bennacer,ALG 8,https://scanini.app/teams/algeria
+panini_world_cup_2026__alg_9,ALG 9,Houssem Aquar,ALG,Algeria,standard,Panini FIFA World Cup 2026,player,Houssem Aquar,ALG 9,https://scanini.app/teams/algeria
+panini_world_cup_2026__arg_1,ARG 1,Team Logo,ARG,Argentina,foil,Panini FIFA World Cup 2026,team logo,Team Logo,ARG 1,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_10,ARG 10,Rodrigo De Paul,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Rodrigo De Paul,ARG 10,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_11,ARG 11,Exequiel Palacios,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Exequiel Palacios,ARG 11,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_12,ARG 12,Leandro Paredes,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Leandro Paredes,ARG 12,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_13,ARG 13,Team Photo,ARG,Argentina,standard,Panini FIFA World Cup 2026,team photo,Team Photo,ARG 13,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_14,ARG 14,Nico Paz,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Nico Paz,ARG 14,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_15,ARG 15,Franco Mastantuono,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Franco Mastantuono,ARG 15,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_16,ARG 16,Nico Gonzalez,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Nico Gonzalez,ARG 16,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_17,ARG 17,Lionel Messi,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Lionel Messi,ARG 17,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_18,ARG 18,Lautaro Martinez,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Lautaro Martinez,ARG 18,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_19,ARG 19,Julian Alvarez,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Julian Alvarez,ARG 19,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_2,ARG 2,Emiliano Martinez,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Emiliano Martinez,ARG 2,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_20,ARG 20,Giuliano Simeone,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Giuliano Simeone,ARG 20,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_3,ARG 3,Nahuel Molina,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Nahuel Molina,ARG 3,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_4,ARG 4,Cristian Romero,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Cristian Romero,ARG 4,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_5,ARG 5,Nicolas Otamendi,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Nicolas Otamendi,ARG 5,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_6,ARG 6,Nicolas Tagliafico,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Nicolas Tagliafico,ARG 6,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_7,ARG 7,Leonardo Balerdi,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Leonardo Balerdi,ARG 7,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_8,ARG 8,Enzo Fernandez,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Enzo Fernandez,ARG 8,https://scanini.app/teams/argentina
+panini_world_cup_2026__arg_9,ARG 9,Alexis Mac Allister,ARG,Argentina,standard,Panini FIFA World Cup 2026,player,Alexis Mac Allister,ARG 9,https://scanini.app/teams/argentina
+panini_world_cup_2026__aus_1,AUS 1,Team Logo,AUS,Australia,foil,Panini FIFA World Cup 2026,team logo,Team Logo,AUS 1,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_10,AUS 10,Milos Degenek,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Milos Degenek,AUS 10,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_11,AUS 11,Jackson Irvine,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Jackson Irvine,AUS 11,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_12,AUS 12,Riley McGree,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Riley McGree,AUS 12,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_13,AUS 13,Team Photo,AUS,Australia,standard,Panini FIFA World Cup 2026,team photo,Team Photo,AUS 13,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_14,AUS 14,Aiden O'Neill,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Aiden O'Neill,AUS 14,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_15,AUS 15,Connor Metcalfe,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Connor Metcalfe,AUS 15,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_16,AUS 16,Patrick Yazbek,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Patrick Yazbek,AUS 16,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_17,AUS 17,Craig Goodwin,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Craig Goodwin,AUS 17,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_18,AUS 18,Kusini Vengi,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Kusini Vengi,AUS 18,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_19,AUS 19,Nestory Irankunda,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Nestory Irankunda,AUS 19,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_2,AUS 2,Mathew Ryan,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Mathew Ryan,AUS 2,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_20,AUS 20,Mohamed Touré,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Mohamed Touré,AUS 20,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_3,AUS 3,Joe Gauci,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Joe Gauci,AUS 3,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_4,AUS 4,Harry Souttar,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Harry Souttar,AUS 4,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_5,AUS 5,Alessandro Circati,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Alessandro Circati,AUS 5,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_6,AUS 6,Jordan Bos,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Jordan Bos,AUS 6,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_7,AUS 7,Aziz Behich,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Aziz Behich,AUS 7,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_8,AUS 8,Cameron Burgess,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Cameron Burgess,AUS 8,https://scanini.app/teams/australia
+panini_world_cup_2026__aus_9,AUS 9,Lewis Miller,AUS,Australia,standard,Panini FIFA World Cup 2026,player,Lewis Miller,AUS 9,https://scanini.app/teams/australia
+panini_world_cup_2026__aut_1,AUT 1,Team Logo,AUT,Austria,foil,Panini FIFA World Cup 2026,team logo,Team Logo,AUT 1,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_10,AUT 10,Xaver Schlager,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Xaver Schlager,AUT 10,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_11,AUT 11,Marcel Sabitzer,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Marcel Sabitzer,AUT 11,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_12,AUT 12,Konrad Laimer,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Konrad Laimer,AUT 12,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_13,AUT 13,Team Photo,AUT,Austria,standard,Panini FIFA World Cup 2026,team photo,Team Photo,AUT 13,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_14,AUT 14,Florian Grillitsch,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Florian Grillitsch,AUT 14,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_15,AUT 15,Nicolas Seiwald,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Nicolas Seiwald,AUT 15,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_16,AUT 16,Romano Schmid,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Romano Schmid,AUT 16,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_17,AUT 17,Patrick Wimmer,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Patrick Wimmer,AUT 17,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_18,AUT 18,Christoph Baumgartner,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Christoph Baumgartner,AUT 18,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_19,AUT 19,Michael Gregoritsch,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Michael Gregoritsch,AUT 19,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_2,AUT 2,Alexander Schlager,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Alexander Schlager,AUT 2,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_20,AUT 20,Marko Arnautović,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Marko Arnautović,AUT 20,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_3,AUT 3,Patrick Pentz,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Patrick Pentz,AUT 3,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_4,AUT 4,David Alaba,AUT,Austria,standard,Panini FIFA World Cup 2026,player,David Alaba,AUT 4,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_5,AUT 5,Kevin Danso,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Kevin Danso,AUT 5,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_6,AUT 6,Philipp Lienhart,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Philipp Lienhart,AUT 6,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_7,AUT 7,Stefan Posch,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Stefan Posch,AUT 7,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_8,AUT 8,Phillipp Mwene,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Phillipp Mwene,AUT 8,https://scanini.app/teams/austria
+panini_world_cup_2026__aut_9,AUT 9,Alexander Prass,AUT,Austria,standard,Panini FIFA World Cup 2026,player,Alexander Prass,AUT 9,https://scanini.app/teams/austria
+panini_world_cup_2026__bel_1,BEL 1,Team Logo,BEL,Belgium,foil,Panini FIFA World Cup 2026,team logo,Team Logo,BEL 1,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_10,BEL 10,Amadou Onana,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Amadou Onana,BEL 10,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_11,BEL 11,Nicolas Raskin,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Nicolas Raskin,BEL 11,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_12,BEL 12,Alexis Saelemaekers,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Alexis Saelemaekers,BEL 12,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_13,BEL 13,Team Photo,BEL,Belgium,standard,Panini FIFA World Cup 2026,team photo,Team Photo,BEL 13,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_14,BEL 14,Hans Vanaken,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Hans Vanaken,BEL 14,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_15,BEL 15,Kevin De Bruyne,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Kevin De Bruyne,BEL 15,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_16,BEL 16,Jérémy Doku,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Jérémy Doku,BEL 16,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_17,BEL 17,Charles De Ketelaere,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Charles De Ketelaere,BEL 17,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_18,BEL 18,Leandro Trossard,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Leandro Trossard,BEL 18,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_19,BEL 19,Loïs Openda,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Loïs Openda,BEL 19,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_2,BEL 2,Thibaut Courtois,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Thibaut Courtois,BEL 2,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_20,BEL 20,Romelu Lukaku,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Romelu Lukaku,BEL 20,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_3,BEL 3,Arthur Theate,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Arthur Theate,BEL 3,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_4,BEL 4,Timothy Castagne,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Timothy Castagne,BEL 4,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_5,BEL 5,Zeno Debast,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Zeno Debast,BEL 5,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_6,BEL 6,Brandon Mechele,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Brandon Mechele,BEL 6,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_7,BEL 7,Maxim De Cuyper,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Maxim De Cuyper,BEL 7,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_8,BEL 8,Thomas Meunier,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Thomas Meunier,BEL 8,https://scanini.app/teams/belgium
+panini_world_cup_2026__bel_9,BEL 9,Youri Tielemans,BEL,Belgium,standard,Panini FIFA World Cup 2026,player,Youri Tielemans,BEL 9,https://scanini.app/teams/belgium
+panini_world_cup_2026__bih_1,BIH 1,Team Logo,BIH,Bosnia and Herzegovina,foil,Panini FIFA World Cup 2026,team logo,Team Logo,BIH 1,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_10,BIH 10,Armin Gigovic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Armin Gigovic,BIH 10,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_11,BIH 11,Ivan Sunjic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Ivan Sunjic,BIH 11,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_12,BIH 12,Ivan Basic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Ivan Basic,BIH 12,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_13,BIH 13,Team Photo,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,team photo,Team Photo,BIH 13,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_14,BIH 14,Dzenis Burnic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Dzenis Burnic,BIH 14,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_15,BIH 15,Esmir Bajraktarevic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Esmir Bajraktarevic,BIH 15,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_16,BIH 16,Amar Memic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Amar Memic,BIH 16,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_17,BIH 17,Ermedin Demirovic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Ermedin Demirovic,BIH 17,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_18,BIH 18,Edin Dzeko,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Edin Dzeko,BIH 18,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_19,BIH 19,Samed Bazdar,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Samed Bazdar,BIH 19,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_2,BIH 2,Nikola Vasilj,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Nikola Vasilj,BIH 2,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_20,BIH 20,Haris Tabakovic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Haris Tabakovic,BIH 20,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_3,BIH 3,Amer Dedic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Amer Dedic,BIH 3,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_4,BIH 4,Sead Kolasinac,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Sead Kolasinac,BIH 4,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_5,BIH 5,Tarik Muharemovic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Tarik Muharemovic,BIH 5,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_6,BIH 6,Nihad Mujakic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Nihad Mujakic,BIH 6,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_7,BIH 7,Nikola Katic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Nikola Katic,BIH 7,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_8,BIH 8,Amir Hadziahmetovic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Amir Hadziahmetovic,BIH 8,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bih_9,BIH 9,Benjamin Tahirovic,BIH,Bosnia and Herzegovina,standard,Panini FIFA World Cup 2026,player,Benjamin Tahirovic,BIH 9,https://scanini.app/teams/bosnia-and-herzegovina
+panini_world_cup_2026__bra_1,BRA 1,Team Logo,BRA,Brazil,foil,Panini FIFA World Cup 2026,team logo,Team Logo,BRA 1,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_10,BRA 10,Casemiro,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Casemiro,BRA 10,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_11,BRA 11,Bruno Guimarães,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Bruno Guimarães,BRA 11,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_12,BRA 12,Luiz Henrique,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Luiz Henrique,BRA 12,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_13,BRA 13,Team Photo,BRA,Brazil,standard,Panini FIFA World Cup 2026,team photo,Team Photo,BRA 13,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_14,BRA 14,Vinicius Júnior,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Vinicius Júnior,BRA 14,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_15,BRA 15,Rodrygo,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Rodrygo,BRA 15,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_16,BRA 16,João Pedro,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,João Pedro,BRA 16,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_17,BRA 17,Matheus Cunha,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Matheus Cunha,BRA 17,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_18,BRA 18,Gabriel Martinelli,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Gabriel Martinelli,BRA 18,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_19,BRA 19,Raphinha,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Raphinha,BRA 19,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_2,BRA 2,Alisson,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Alisson,BRA 2,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_20,BRA 20,Estévão,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Estévão,BRA 20,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_3,BRA 3,Bento,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Bento,BRA 3,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_4,BRA 4,Marquinhos,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Marquinhos,BRA 4,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_5,BRA 5,Éder Militão,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Éder Militão,BRA 5,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_6,BRA 6,Gabriel Magalhães,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Gabriel Magalhães,BRA 6,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_7,BRA 7,Danilo,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Danilo,BRA 7,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_8,BRA 8,Wesley,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Wesley,BRA 8,https://scanini.app/teams/brazil
+panini_world_cup_2026__bra_9,BRA 9,Lucas Paquetá,BRA,Brazil,standard,Panini FIFA World Cup 2026,player,Lucas Paquetá,BRA 9,https://scanini.app/teams/brazil
+panini_world_cup_2026__can_1,CAN 1,Team Logo,CAN,Canada,foil,Panini FIFA World Cup 2026,team logo,Team Logo,CAN 1,https://scanini.app/teams/canada
+panini_world_cup_2026__can_10,CAN 10,Stephen Eustáquio,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Stephen Eustáquio,CAN 10,https://scanini.app/teams/canada
+panini_world_cup_2026__can_11,CAN 11,Ismaël Koné,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Ismaël Koné,CAN 11,https://scanini.app/teams/canada
+panini_world_cup_2026__can_12,CAN 12,Jonathan Osorio,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Jonathan Osorio,CAN 12,https://scanini.app/teams/canada
+panini_world_cup_2026__can_13,CAN 13,Team Photo,CAN,Canada,standard,Panini FIFA World Cup 2026,team photo,Team Photo,CAN 13,https://scanini.app/teams/canada
+panini_world_cup_2026__can_14,CAN 14,Jacob Shaffelburg,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Jacob Shaffelburg,CAN 14,https://scanini.app/teams/canada
+panini_world_cup_2026__can_15,CAN 15,Mathieu Choinière,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Mathieu Choinière,CAN 15,https://scanini.app/teams/canada
+panini_world_cup_2026__can_16,CAN 16,Niko Sigur,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Niko Sigur,CAN 16,https://scanini.app/teams/canada
+panini_world_cup_2026__can_17,CAN 17,Tajon Buchanan,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Tajon Buchanan,CAN 17,https://scanini.app/teams/canada
+panini_world_cup_2026__can_18,CAN 18,Liam Millar,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Liam Millar,CAN 18,https://scanini.app/teams/canada
+panini_world_cup_2026__can_19,CAN 19,Cyle Larin,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Cyle Larin,CAN 19,https://scanini.app/teams/canada
+panini_world_cup_2026__can_2,CAN 2,Dayne St.Clair,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Dayne St.Clair,CAN 2,https://scanini.app/teams/canada
+panini_world_cup_2026__can_20,CAN 20,Jonathan David,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Jonathan David,CAN 20,https://scanini.app/teams/canada
+panini_world_cup_2026__can_3,CAN 3,Alphonso Davies,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Alphonso Davies,CAN 3,https://scanini.app/teams/canada
+panini_world_cup_2026__can_4,CAN 4,Alistair Johnston,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Alistair Johnston,CAN 4,https://scanini.app/teams/canada
+panini_world_cup_2026__can_5,CAN 5,Samuel Adekugbe,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Samuel Adekugbe,CAN 5,https://scanini.app/teams/canada
+panini_world_cup_2026__can_6,CAN 6,Riche Larvea,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Riche Larvea,CAN 6,https://scanini.app/teams/canada
+panini_world_cup_2026__can_7,CAN 7,Derek Cornelius,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Derek Cornelius,CAN 7,https://scanini.app/teams/canada
+panini_world_cup_2026__can_8,CAN 8,Moïse Bombito,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Moïse Bombito,CAN 8,https://scanini.app/teams/canada
+panini_world_cup_2026__can_9,CAN 9,Kamal Miller,CAN,Canada,standard,Panini FIFA World Cup 2026,player,Kamal Miller,CAN 9,https://scanini.app/teams/canada
+panini_world_cup_2026__civ_1,CIV 1,Team Logo,CIV,Côte d'Ivoire,foil,Panini FIFA World Cup 2026,team logo,Team Logo,CIV 1,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_10,CIV 10,Franck Kessie,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Franck Kessie,CIV 10,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_11,CIV 11,Seko Fofana,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Seko Fofana,CIV 11,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_12,CIV 12,Ibrahim Sangare,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Ibrahim Sangare,CIV 12,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_13,CIV 13,Team Photo,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,team photo,Team Photo,CIV 13,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_14,CIV 14,Jean-Philippe Gbamin,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Jean-Philippe Gbamin,CIV 14,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_15,CIV 15,Amad Diallo,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Amad Diallo,CIV 15,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_16,CIV 16,Sébastien Haller,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Sébastien Haller,CIV 16,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_17,CIV 17,Simon Adingra,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Simon Adingra,CIV 17,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_18,CIV 18,Yan Diomande,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Yan Diomande,CIV 18,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_19,CIV 19,Evann Guessand,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Evann Guessand,CIV 19,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_2,CIV 2,Yahia Fofana,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Yahia Fofana,CIV 2,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_20,CIV 20,Oumar Diakite,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Oumar Diakite,CIV 20,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_3,CIV 3,Ghislain Konan,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Ghislain Konan,CIV 3,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_4,CIV 4,Wilfried Singo,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Wilfried Singo,CIV 4,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_5,CIV 5,Odilon Kossounou,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Odilon Kossounou,CIV 5,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_6,CIV 6,Evan Ndicka,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Evan Ndicka,CIV 6,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_7,CIV 7,Willy Boly,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Willy Boly,CIV 7,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_8,CIV 8,Emmanuel Agbadou,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Emmanuel Agbadou,CIV 8,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__civ_9,CIV 9,Ousmane Diomande,CIV,Côte d'Ivoire,standard,Panini FIFA World Cup 2026,player,Ousmane Diomande,CIV 9,https://scanini.app/teams/cote-divoire
+panini_world_cup_2026__cod_1,COD 1,Team Logo,COD,DR Congo,foil,Panini FIFA World Cup 2026,team logo,Team Logo,COD 1,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_10,COD 10,Edo Kayembe,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Edo Kayembe,COD 10,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_11,COD 11,Samuel Moutoussamy,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Samuel Moutoussamy,COD 11,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_12,COD 12,Noah Sadiki,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Noah Sadiki,COD 12,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_13,COD 13,Team Photo,COD,DR Congo,standard,Panini FIFA World Cup 2026,team photo,Team Photo,COD 13,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_14,COD 14,Théo Bongonda,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Théo Bongonda,COD 14,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_15,COD 15,Meschak Elia,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Meschak Elia,COD 15,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_16,COD 16,Yoane Wissa,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Yoane Wissa,COD 16,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_17,COD 17,Brian Cipenga,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Brian Cipenga,COD 17,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_18,COD 18,Fiston Mayele,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Fiston Mayele,COD 18,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_19,COD 19,Cédric Bakambu,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Cédric Bakambu,COD 19,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_2,COD 2,Lionel Mpasi,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Lionel Mpasi,COD 2,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_20,COD 20,Nathanaël Mbuku,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Nathanaël Mbuku,COD 20,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_3,COD 3,Aaron Wan-Bissaka,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Aaron Wan-Bissaka,COD 3,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_4,COD 4,Axel Tuanzebe,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Axel Tuanzebe,COD 4,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_5,COD 5,Arthur Masuaku,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Arthur Masuaku,COD 5,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_6,COD 6,Chancel Mbemba,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Chancel Mbemba,COD 6,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_7,COD 7,Joris Kayembe,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Joris Kayembe,COD 7,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_8,COD 8,Charles Pickel,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Charles Pickel,COD 8,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__cod_9,COD 9,Ngal'ayel Mukau,COD,DR Congo,standard,Panini FIFA World Cup 2026,player,Ngal'ayel Mukau,COD 9,https://scanini.app/teams/dr-congo
+panini_world_cup_2026__col_1,COL 1,Team Logo,COL,Colombia,foil,Panini FIFA World Cup 2026,team logo,Team Logo,COL 1,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_10,COL 10,Jefferson Lerma,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Jefferson Lerma,COL 10,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_11,COL 11,Kevin Castaño,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Kevin Castaño,COL 11,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_12,COL 12,Richard Rios,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Richard Rios,COL 12,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_13,COL 13,Team Photo,COL,Colombia,standard,Panini FIFA World Cup 2026,team photo,Team Photo,COL 13,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_14,COL 14,James Rodriguez,COL,Colombia,standard,Panini FIFA World Cup 2026,player,James Rodriguez,COL 14,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_15,COL 15,Juan Fernando Quintero,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Juan Fernando Quintero,COL 15,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_16,COL 16,Jorge Carrascal,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Jorge Carrascal,COL 16,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_17,COL 17,Jon Arias,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Jon Arias,COL 17,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_18,COL 18,Jhon Cordova,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Jhon Cordova,COL 18,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_19,COL 19,Luis Suarez,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Luis Suarez,COL 19,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_2,COL 2,Camilo Vargas,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Camilo Vargas,COL 2,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_20,COL 20,Luis Diaz,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Luis Diaz,COL 20,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_3,COL 3,David Ospina,COL,Colombia,standard,Panini FIFA World Cup 2026,player,David Ospina,COL 3,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_4,COL 4,Dávinson Sánchez,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Dávinson Sánchez,COL 4,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_5,COL 5,Yerry Mina,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Yerry Mina,COL 5,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_6,COL 6,Daniel Munoz,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Daniel Munoz,COL 6,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_7,COL 7,Johan Mojica,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Johan Mojica,COL 7,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_8,COL 8,Jhon Lucumí,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Jhon Lucumí,COL 8,https://scanini.app/teams/colombia
+panini_world_cup_2026__col_9,COL 9,Santiago Arias,COL,Colombia,standard,Panini FIFA World Cup 2026,player,Santiago Arias,COL 9,https://scanini.app/teams/colombia
+panini_world_cup_2026__cpv_1,CPV 1,Team Logo,CPV,Cape Verde,foil,Panini FIFA World Cup 2026,team logo,Team Logo,CPV 1,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_10,CPV 10,Kevin Pina,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Kevin Pina,CPV 10,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_11,CPV 11,Patrick Andrade,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Patrick Andrade,CPV 11,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_12,CPV 12,Jamiro Monteiro,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Jamiro Monteiro,CPV 12,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_13,CPV 13,Team Photo,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,team photo,Team Photo,CPV 13,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_14,CPV 14,Deroy Duarte,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Deroy Duarte,CPV 14,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_15,CPV 15,Garry Rodrigues,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Garry Rodrigues,CPV 15,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_16,CPV 16,Jovane Cabral,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Jovane Cabral,CPV 16,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_17,CPV 17,Ryan Mendes,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Ryan Mendes,CPV 17,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_18,CPV 18,Dailon Livramento,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Dailon Livramento,CPV 18,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_19,CPV 19,Willy Semedo,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Willy Semedo,CPV 19,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_2,CPV 2,Vozinha,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Vozinha,CPV 2,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_20,CPV 20,Bebe,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Bebe,CPV 20,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_3,CPV 3,Logan Costa,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Logan Costa,CPV 3,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_4,CPV 4,Pico,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Pico,CPV 4,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_5,CPV 5,Diney,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Diney,CPV 5,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_6,CPV 6,Steven Moreira,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Steven Moreira,CPV 6,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_7,CPV 7,Wagner Pina,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Wagner Pina,CPV 7,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_8,CPV 8,Joao Paulo,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Joao Paulo,CPV 8,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cpv_9,CPV 9,Yannick Semedo,CPV,Cape Verde,standard,Panini FIFA World Cup 2026,player,Yannick Semedo,CPV 9,https://scanini.app/teams/cape-verde
+panini_world_cup_2026__cro_1,CRO 1,Team Logo,CRO,Croatia,foil,Panini FIFA World Cup 2026,team logo,Team Logo,CRO 1,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_10,CRO 10,Mateo Kovacic,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Mateo Kovacic,CRO 10,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_11,CRO 11,Martin Baturina,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Martin Baturina,CRO 11,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_12,CRO 12,Lovro Majer,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Lovro Majer,CRO 12,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_13,CRO 13,Team Photo,CRO,Croatia,standard,Panini FIFA World Cup 2026,team photo,Team Photo,CRO 13,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_14,CRO 14,Mario Pasalic,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Mario Pasalic,CRO 14,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_15,CRO 15,Petar Sucic,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Petar Sucic,CRO 15,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_16,CRO 16,Ivan Perišić,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Ivan Perišić,CRO 16,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_17,CRO 17,Marco Pasalic,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Marco Pasalic,CRO 17,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_18,CRO 18,Ante Budimir,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Ante Budimir,CRO 18,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_19,CRO 19,Andrej Kramarić,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Andrej Kramarić,CRO 19,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_2,CRO 2,Dominik Livaković,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Dominik Livaković,CRO 2,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_20,CRO 20,Franjo Ivanovic,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Franjo Ivanovic,CRO 20,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_3,CRO 3,Duje Caleta-Car,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Duje Caleta-Car,CRO 3,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_4,CRO 4,Josko Gvardiol,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Josko Gvardiol,CRO 4,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_5,CRO 5,Josip Stanišić,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Josip Stanišić,CRO 5,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_6,CRO 6,Luka Vušković,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Luka Vušković,CRO 6,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_7,CRO 7,Josip Sutalo,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Josip Sutalo,CRO 7,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_8,CRO 8,Kristijan Jakic,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Kristijan Jakic,CRO 8,https://scanini.app/teams/croatia
+panini_world_cup_2026__cro_9,CRO 9,Luka Modrić,CRO,Croatia,standard,Panini FIFA World Cup 2026,player,Luka Modrić,CRO 9,https://scanini.app/teams/croatia
+panini_world_cup_2026__cuw_1,CUW 1,Team Logo,CUW,Curaçao,foil,Panini FIFA World Cup 2026,team logo,Team Logo,CUW 1,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_10,CUW 10,Godfried Roemeratoe,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Godfried Roemeratoe,CUW 10,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_11,CUW 11,Juninho Bacuna,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Juninho Bacuna,CUW 11,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_12,CUW 12,Leandro Bacuna,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Leandro Bacuna,CUW 12,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_13,CUW 13,Team Photo,CUW,Curaçao,standard,Panini FIFA World Cup 2026,team photo,Team Photo,CUW 13,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_14,CUW 14,Tahith Chong,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Tahith Chong,CUW 14,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_15,CUW 15,Kenji Gorre,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Kenji Gorre,CUW 15,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_16,CUW 16,Jearl Margaritha,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Jearl Margaritha,CUW 16,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_17,CUW 17,Jurgen Locadia,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Jurgen Locadia,CUW 17,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_18,CUW 18,Jeremy Antonisse,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Jeremy Antonisse,CUW 18,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_19,CUW 19,Gervane Kastaneer,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Gervane Kastaneer,CUW 19,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_2,CUW 2,Eloy Room,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Eloy Room,CUW 2,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_20,CUW 20,Sontje Hansen,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Sontje Hansen,CUW 20,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_3,CUW 3,Armando Obispo,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Armando Obispo,CUW 3,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_4,CUW 4,Sherel Floranus,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Sherel Floranus,CUW 4,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_5,CUW 5,Jurien Gaari,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Jurien Gaari,CUW 5,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_6,CUW 6,Joshua Brenet,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Joshua Brenet,CUW 6,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_7,CUW 7,Roshon Van Eijma,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Roshon Van Eijma,CUW 7,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_8,CUW 8,Shurandy Sambo,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Shurandy Sambo,CUW 8,https://scanini.app/teams/curacao
+panini_world_cup_2026__cuw_9,CUW 9,Livano Comenencia,CUW,Curaçao,standard,Panini FIFA World Cup 2026,player,Livano Comenencia,CUW 9,https://scanini.app/teams/curacao
+panini_world_cup_2026__cze_1,CZE 1,Team Logo,CZE,Czechia,foil,Panini FIFA World Cup 2026,team logo,Team Logo,CZE 1,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_10,CZE 10,Lukas Provod,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Lukas Provod,CZE 10,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_11,CZE 11,Lukas Cerv,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Lukas Cerv,CZE 11,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_12,CZE 12,Tomas Soucek,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Tomas Soucek,CZE 12,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_13,CZE 13,Team Photo,CZE,Czechia,standard,Panini FIFA World Cup 2026,team photo,Team Photo,CZE 13,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_14,CZE 14,Pavel Sulc,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Pavel Sulc,CZE 14,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_15,CZE 15,Matej Vydra,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Matej Vydra,CZE 15,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_16,CZE 16,Vasil Kusej,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Vasil Kusej,CZE 16,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_17,CZE 17,Tomas Chory,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Tomas Chory,CZE 17,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_18,CZE 18,Vaclav Cerny,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Vaclav Cerny,CZE 18,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_19,CZE 19,Adam Hlozek,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Adam Hlozek,CZE 19,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_2,CZE 2,Matej Kovar,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Matej Kovar,CZE 2,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_20,CZE 20,Patrik Schick,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Patrik Schick,CZE 20,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_3,CZE 3,Jindrich Stanek,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Jindrich Stanek,CZE 3,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_4,CZE 4,Ladislav Krejci,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Ladislav Krejci,CZE 4,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_5,CZE 5,Vladimir Coufal,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Vladimir Coufal,CZE 5,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_6,CZE 6,Jaroslav Zeleny,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Jaroslav Zeleny,CZE 6,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_7,CZE 7,Tomas Holes,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Tomas Holes,CZE 7,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_8,CZE 8,David Zima,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,David Zima,CZE 8,https://scanini.app/teams/czechia
+panini_world_cup_2026__cze_9,CZE 9,Michal Sadilek,CZE,Czechia,standard,Panini FIFA World Cup 2026,player,Michal Sadilek,CZE 9,https://scanini.app/teams/czechia
+panini_world_cup_2026__ecu_1,ECU 1,Team Logo,ECU,Ecuador,foil,Panini FIFA World Cup 2026,team logo,Team Logo,ECU 1,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_10,ECU 10,Alan Franco,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Alan Franco,ECU 10,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_11,ECU 11,Kendry Paez,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Kendry Paez,ECU 11,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_12,ECU 12,Pedro Vite,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Pedro Vite,ECU 12,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_13,ECU 13,Team Photo,ECU,Ecuador,standard,Panini FIFA World Cup 2026,team photo,Team Photo,ECU 13,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_14,ECU 14,John Veboah,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,John Veboah,ECU 14,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_15,ECU 15,Leonardo Campana,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Leonardo Campana,ECU 15,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_16,ECU 16,Gonzalo Plata,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Gonzalo Plata,ECU 16,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_17,ECU 17,Nilson Angulo,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Nilson Angulo,ECU 17,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_18,ECU 18,Alan Minda,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Alan Minda,ECU 18,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_19,ECU 19,Kevin Rodriguez,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Kevin Rodriguez,ECU 19,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_2,ECU 2,Hernán Galíndez,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Hernán Galíndez,ECU 2,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_20,ECU 20,Enner Valencia,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Enner Valencia,ECU 20,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_3,ECU 3,Gonzalo Valle,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Gonzalo Valle,ECU 3,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_4,ECU 4,Piero Hincapié,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Piero Hincapié,ECU 4,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_5,ECU 5,Pervis Estupiñán,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Pervis Estupiñán,ECU 5,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_6,ECU 6,Willian Pacho,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Willian Pacho,ECU 6,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_7,ECU 7,Ángelo Preciado,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Ángelo Preciado,ECU 7,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_8,ECU 8,Joel Ordóñez,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Joel Ordóñez,ECU 8,https://scanini.app/teams/ecuador
+panini_world_cup_2026__ecu_9,ECU 9,Moises Caicedo,ECU,Ecuador,standard,Panini FIFA World Cup 2026,player,Moises Caicedo,ECU 9,https://scanini.app/teams/ecuador
+panini_world_cup_2026__egy_1,EGY 1,Team Logo,EGY,Egypt,foil,Panini FIFA World Cup 2026,team logo,Team Logo,EGY 1,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_10,EGY 10,Marwan Attia,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Marwan Attia,EGY 10,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_11,EGY 11,Zizo,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Zizo,EGY 11,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_12,EGY 12,Hamdy Fathy,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Hamdy Fathy,EGY 12,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_13,EGY 13,Team Photo,EGY,Egypt,standard,Panini FIFA World Cup 2026,team photo,Team Photo,EGY 13,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_14,EGY 14,Mohamed Lasheen,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Mohamed Lasheen,EGY 14,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_15,EGY 15,Emam Ashour,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Emam Ashour,EGY 15,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_16,EGY 16,Osama Faisal,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Osama Faisal,EGY 16,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_17,EGY 17,Mohamed Salah,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Mohamed Salah,EGY 17,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_18,EGY 18,Mostafa Mohamed,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Mostafa Mohamed,EGY 18,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_19,EGY 19,Trezeguet,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Trezeguet,EGY 19,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_2,EGY 2,Mohamed El Shenawy,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Mohamed El Shenawy,EGY 2,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_20,EGY 20,Omar Marmoush,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Omar Marmoush,EGY 20,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_3,EGY 3,Mohamed Hany,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Mohamed Hany,EGY 3,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_4,EGY 4,Mohamed Hamdy,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Mohamed Hamdy,EGY 4,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_5,EGY 5,Yasser Ibrahim,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Yasser Ibrahim,EGY 5,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_6,EGY 6,Khaled Sobhi,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Khaled Sobhi,EGY 6,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_7,EGY 7,Ramy Rabia,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Ramy Rabia,EGY 7,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_8,EGY 8,Hossam Abdelmaguid,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Hossam Abdelmaguid,EGY 8,https://scanini.app/teams/egypt
+panini_world_cup_2026__egy_9,EGY 9,Ahmed Fatouh,EGY,Egypt,standard,Panini FIFA World Cup 2026,player,Ahmed Fatouh,EGY 9,https://scanini.app/teams/egypt
+panini_world_cup_2026__eng_1,ENG 1,Team Logo,ENG,England,foil,Panini FIFA World Cup 2026,team logo,Team Logo,ENG 1,https://scanini.app/teams/england
+panini_world_cup_2026__eng_10,ENG 10,Declan Rice,ENG,England,standard,Panini FIFA World Cup 2026,player,Declan Rice,ENG 10,https://scanini.app/teams/england
+panini_world_cup_2026__eng_11,ENG 11,Jude Bellingham,ENG,England,standard,Panini FIFA World Cup 2026,player,Jude Bellingham,ENG 11,https://scanini.app/teams/england
+panini_world_cup_2026__eng_12,ENG 12,Cole Palmer,ENG,England,standard,Panini FIFA World Cup 2026,player,Cole Palmer,ENG 12,https://scanini.app/teams/england
+panini_world_cup_2026__eng_13,ENG 13,Team Photo,ENG,England,standard,Panini FIFA World Cup 2026,team photo,Team Photo,ENG 13,https://scanini.app/teams/england
+panini_world_cup_2026__eng_14,ENG 14,Morgan Rogers,ENG,England,standard,Panini FIFA World Cup 2026,player,Morgan Rogers,ENG 14,https://scanini.app/teams/england
+panini_world_cup_2026__eng_15,ENG 15,Anthony Gordon,ENG,England,standard,Panini FIFA World Cup 2026,player,Anthony Gordon,ENG 15,https://scanini.app/teams/england
+panini_world_cup_2026__eng_16,ENG 16,Phil Foden,ENG,England,standard,Panini FIFA World Cup 2026,player,Phil Foden,ENG 16,https://scanini.app/teams/england
+panini_world_cup_2026__eng_17,ENG 17,Bukayo Saka,ENG,England,standard,Panini FIFA World Cup 2026,player,Bukayo Saka,ENG 17,https://scanini.app/teams/england
+panini_world_cup_2026__eng_18,ENG 18,Harry Kane,ENG,England,standard,Panini FIFA World Cup 2026,player,Harry Kane,ENG 18,https://scanini.app/teams/england
+panini_world_cup_2026__eng_19,ENG 19,Marcus Rashford,ENG,England,standard,Panini FIFA World Cup 2026,player,Marcus Rashford,ENG 19,https://scanini.app/teams/england
+panini_world_cup_2026__eng_2,ENG 2,Jordan Pickford,ENG,England,standard,Panini FIFA World Cup 2026,player,Jordan Pickford,ENG 2,https://scanini.app/teams/england
+panini_world_cup_2026__eng_20,ENG 20,Ollie Watkins,ENG,England,standard,Panini FIFA World Cup 2026,player,Ollie Watkins,ENG 20,https://scanini.app/teams/england
+panini_world_cup_2026__eng_3,ENG 3,John Stones,ENG,England,standard,Panini FIFA World Cup 2026,player,John Stones,ENG 3,https://scanini.app/teams/england
+panini_world_cup_2026__eng_4,ENG 4,Marc Guéhi,ENG,England,standard,Panini FIFA World Cup 2026,player,Marc Guéhi,ENG 4,https://scanini.app/teams/england
+panini_world_cup_2026__eng_5,ENG 5,Ezri Konsa,ENG,England,standard,Panini FIFA World Cup 2026,player,Ezri Konsa,ENG 5,https://scanini.app/teams/england
+panini_world_cup_2026__eng_6,ENG 6,Trent Alexander-Arnold,ENG,England,standard,Panini FIFA World Cup 2026,player,Trent Alexander-Arnold,ENG 6,https://scanini.app/teams/england
+panini_world_cup_2026__eng_7,ENG 7,Reece James,ENG,England,standard,Panini FIFA World Cup 2026,player,Reece James,ENG 7,https://scanini.app/teams/england
+panini_world_cup_2026__eng_8,ENG 8,Dan Burn,ENG,England,standard,Panini FIFA World Cup 2026,player,Dan Burn,ENG 8,https://scanini.app/teams/england
+panini_world_cup_2026__eng_9,ENG 9,Jordan Henderson,ENG,England,standard,Panini FIFA World Cup 2026,player,Jordan Henderson,ENG 9,https://scanini.app/teams/england
+panini_world_cup_2026__esp_1,ESP 1,Team Logo,ESP,Spain,foil,Panini FIFA World Cup 2026,team logo,Team Logo,ESP 1,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_10,ESP 10,Rodri,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Rodri,ESP 10,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_11,ESP 11,Pedri,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Pedri,ESP 11,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_12,ESP 12,Fabian Ruiz,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Fabian Ruiz,ESP 12,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_13,ESP 13,Team Photo,ESP,Spain,standard,Panini FIFA World Cup 2026,team photo,Team Photo,ESP 13,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_14,ESP 14,Mikel Merino,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Mikel Merino,ESP 14,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_15,ESP 15,Lamine Yamal,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Lamine Yamal,ESP 15,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_16,ESP 16,Dani Olmo,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Dani Olmo,ESP 16,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_17,ESP 17,Nico Williams,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Nico Williams,ESP 17,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_18,ESP 18,Ferran Torres,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Ferran Torres,ESP 18,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_19,ESP 19,Álvaro Morata,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Álvaro Morata,ESP 19,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_2,ESP 2,Unai Simon,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Unai Simon,ESP 2,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_20,ESP 20,Mikel Oyarzabal,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Mikel Oyarzabal,ESP 20,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_3,ESP 3,Robin Le Normand,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Robin Le Normand,ESP 3,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_4,ESP 4,Aymeric Laporte,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Aymeric Laporte,ESP 4,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_5,ESP 5,Dean Huijsen,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Dean Huijsen,ESP 5,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_6,ESP 6,Pedro Porro,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Pedro Porro,ESP 6,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_7,ESP 7,Dani Carvajal,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Dani Carvajal,ESP 7,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_8,ESP 8,Marc Cucurella,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Marc Cucurella,ESP 8,https://scanini.app/teams/spain
+panini_world_cup_2026__esp_9,ESP 9,Martín Zubimendi,ESP,Spain,standard,Panini FIFA World Cup 2026,player,Martín Zubimendi,ESP 9,https://scanini.app/teams/spain
+panini_world_cup_2026__fra_1,FRA 1,Team Logo,FRA,France,foil,Panini FIFA World Cup 2026,team logo,Team Logo,FRA 1,https://scanini.app/teams/france
+panini_world_cup_2026__fra_10,FRA 10,Eduardo Camavinga,FRA,France,standard,Panini FIFA World Cup 2026,player,Eduardo Camavinga,FRA 10,https://scanini.app/teams/france
+panini_world_cup_2026__fra_11,FRA 11,Manu Kone,FRA,France,standard,Panini FIFA World Cup 2026,player,Manu Kone,FRA 11,https://scanini.app/teams/france
+panini_world_cup_2026__fra_12,FRA 12,Adrien Rabiot,FRA,France,standard,Panini FIFA World Cup 2026,player,Adrien Rabiot,FRA 12,https://scanini.app/teams/france
+panini_world_cup_2026__fra_13,FRA 13,Team Photo,FRA,France,standard,Panini FIFA World Cup 2026,team photo,Team Photo,FRA 13,https://scanini.app/teams/france
+panini_world_cup_2026__fra_14,FRA 14,Michael Olise,FRA,France,standard,Panini FIFA World Cup 2026,player,Michael Olise,FRA 14,https://scanini.app/teams/france
+panini_world_cup_2026__fra_15,FRA 15,Ousmane Dembele,FRA,France,standard,Panini FIFA World Cup 2026,player,Ousmane Dembele,FRA 15,https://scanini.app/teams/france
+panini_world_cup_2026__fra_16,FRA 16,Bradley Barcola,FRA,France,standard,Panini FIFA World Cup 2026,player,Bradley Barcola,FRA 16,https://scanini.app/teams/france
+panini_world_cup_2026__fra_17,FRA 17,Désiré Doué,FRA,France,standard,Panini FIFA World Cup 2026,player,Désiré Doué,FRA 17,https://scanini.app/teams/france
+panini_world_cup_2026__fra_18,FRA 18,Kingsley Coman,FRA,France,standard,Panini FIFA World Cup 2026,player,Kingsley Coman,FRA 18,https://scanini.app/teams/france
+panini_world_cup_2026__fra_19,FRA 19,Hugo Ekitike,FRA,France,standard,Panini FIFA World Cup 2026,player,Hugo Ekitike,FRA 19,https://scanini.app/teams/france
+panini_world_cup_2026__fra_2,FRA 2,Mike Maignan,FRA,France,standard,Panini FIFA World Cup 2026,player,Mike Maignan,FRA 2,https://scanini.app/teams/france
+panini_world_cup_2026__fra_20,FRA 20,Kylian Mbappe,FRA,France,standard,Panini FIFA World Cup 2026,player,Kylian Mbappe,FRA 20,https://scanini.app/teams/france
+panini_world_cup_2026__fra_3,FRA 3,Theo Hernandez,FRA,France,standard,Panini FIFA World Cup 2026,player,Theo Hernandez,FRA 3,https://scanini.app/teams/france
+panini_world_cup_2026__fra_4,FRA 4,William Saliba,FRA,France,standard,Panini FIFA World Cup 2026,player,William Saliba,FRA 4,https://scanini.app/teams/france
+panini_world_cup_2026__fra_5,FRA 5,Jules Kounde,FRA,France,standard,Panini FIFA World Cup 2026,player,Jules Kounde,FRA 5,https://scanini.app/teams/france
+panini_world_cup_2026__fra_6,FRA 6,Ibrahima Konate,FRA,France,standard,Panini FIFA World Cup 2026,player,Ibrahima Konate,FRA 6,https://scanini.app/teams/france
+panini_world_cup_2026__fra_7,FRA 7,Dayot Upamecano,FRA,France,standard,Panini FIFA World Cup 2026,player,Dayot Upamecano,FRA 7,https://scanini.app/teams/france
+panini_world_cup_2026__fra_8,FRA 8,Lucas Digne,FRA,France,standard,Panini FIFA World Cup 2026,player,Lucas Digne,FRA 8,https://scanini.app/teams/france
+panini_world_cup_2026__fra_9,FRA 9,Aurélien Tchouaméni,FRA,France,standard,Panini FIFA World Cup 2026,player,Aurélien Tchouaméni,FRA 9,https://scanini.app/teams/france
+panini_world_cup_2026__fwc_1,FWC 1,Official Emblem,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Official Emblem,FWC 1,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_10,FWC 10,Uruguay 1950 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Uruguay 1950 - World Cup History,FWC 10,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_11,FWC 11,West Germany 1954 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,West Germany 1954 - World Cup History,FWC 11,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_12,FWC 12,Brazil 1962 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Brazil 1962 - World Cup History,FWC 12,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_13,FWC 13,West Germany 1974 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,West Germany 1974 - World Cup History,FWC 13,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_14,FWC 14,Argentina 1986 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Argentina 1986 - World Cup History,FWC 14,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_15,FWC 15,Brazil 1994 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Brazil 1994 - World Cup History,FWC 15,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_16,FWC 16,Brazil 2002 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Brazil 2002 - World Cup History,FWC 16,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_17,FWC 17,Italy 2006 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Italy 2006 - World Cup History,FWC 17,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_18,FWC 18,Germany 2014 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Germany 2014 - World Cup History,FWC 18,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_19,FWC 19,Argentina 2022 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Argentina 2022 - World Cup History,FWC 19,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_2,FWC 2,Official Emblem,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Official Emblem,FWC 2,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_3,FWC 3,Official Mascots,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Official Mascots,FWC 3,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_4,FWC 4,Official Slogan,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Official Slogan,FWC 4,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_5,FWC 5,Official Ball,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Official Ball,FWC 5,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_6,FWC 6,Canada - Host Countries & Cities,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Canada - Host Countries & Cities,FWC 6,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_7,FWC 7,Mexico - Host Countries & Cities,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Mexico - Host Countries & Cities,FWC 7,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_8,FWC 8,USA - Host Countries & Cities,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,USA - Host Countries & Cities,FWC 8,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__fwc_9,FWC 9,Italy 1934 - World Cup History,FWC,World Cup History,foil,Panini FIFA World Cup 2026,fwc special,Italy 1934 - World Cup History,FWC 9,https://scanini.app/teams/world-cup-history
+panini_world_cup_2026__ger_1,GER 1,Team Logo,GER,Germany,foil,Panini FIFA World Cup 2026,team logo,Team Logo,GER 1,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_10,GER 10,Joshua Kimmich,GER,Germany,standard,Panini FIFA World Cup 2026,player,Joshua Kimmich,GER 10,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_11,GER 11,Florian Wirtz,GER,Germany,standard,Panini FIFA World Cup 2026,player,Florian Wirtz,GER 11,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_12,GER 12,Felix Nmecha,GER,Germany,standard,Panini FIFA World Cup 2026,player,Felix Nmecha,GER 12,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_13,GER 13,Team Photo,GER,Germany,standard,Panini FIFA World Cup 2026,team photo,Team Photo,GER 13,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_14,GER 14,Leon Goretzka,GER,Germany,standard,Panini FIFA World Cup 2026,player,Leon Goretzka,GER 14,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_15,GER 15,Jamal Musiala,GER,Germany,standard,Panini FIFA World Cup 2026,player,Jamal Musiala,GER 15,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_16,GER 16,Serge Gnabry,GER,Germany,standard,Panini FIFA World Cup 2026,player,Serge Gnabry,GER 16,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_17,GER 17,Kai Havertz,GER,Germany,standard,Panini FIFA World Cup 2026,player,Kai Havertz,GER 17,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_18,GER 18,Leroy Sane,GER,Germany,standard,Panini FIFA World Cup 2026,player,Leroy Sane,GER 18,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_19,GER 19,Karim Adeyemi,GER,Germany,standard,Panini FIFA World Cup 2026,player,Karim Adeyemi,GER 19,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_2,GER 2,Marc-André ter Stegen,GER,Germany,standard,Panini FIFA World Cup 2026,player,Marc-André ter Stegen,GER 2,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_20,GER 20,Nick Woltemade,GER,Germany,standard,Panini FIFA World Cup 2026,player,Nick Woltemade,GER 20,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_3,GER 3,Jonathan Tah,GER,Germany,standard,Panini FIFA World Cup 2026,player,Jonathan Tah,GER 3,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_4,GER 4,David Raum,GER,Germany,standard,Panini FIFA World Cup 2026,player,David Raum,GER 4,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_5,GER 5,Nico Schlotterbeck,GER,Germany,standard,Panini FIFA World Cup 2026,player,Nico Schlotterbeck,GER 5,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_6,GER 6,Antonio Rüdiger,GER,Germany,standard,Panini FIFA World Cup 2026,player,Antonio Rüdiger,GER 6,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_7,GER 7,Waldemar Anton,GER,Germany,standard,Panini FIFA World Cup 2026,player,Waldemar Anton,GER 7,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_8,GER 8,Ridle Baku,GER,Germany,standard,Panini FIFA World Cup 2026,player,Ridle Baku,GER 8,https://scanini.app/teams/germany
+panini_world_cup_2026__ger_9,GER 9,Maximilian Mittelstadt,GER,Germany,standard,Panini FIFA World Cup 2026,player,Maximilian Mittelstadt,GER 9,https://scanini.app/teams/germany
+panini_world_cup_2026__gha_1,GHA 1,Team Logo,GHA,Ghana,foil,Panini FIFA World Cup 2026,team logo,Team Logo,GHA 1,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_10,GHA 10,Thomas Partey,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Thomas Partey,GHA 10,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_11,GHA 11,Salis Abdul Samed,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Salis Abdul Samed,GHA 11,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_12,GHA 12,Kamaldeen Sulemana,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Kamaldeen Sulemana,GHA 12,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_13,GHA 13,Team Photo,GHA,Ghana,standard,Panini FIFA World Cup 2026,team photo,Team Photo,GHA 13,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_14,GHA 14,Mohammed Kudus,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Mohammed Kudus,GHA 14,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_15,GHA 15,Inaki Williams,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Inaki Williams,GHA 15,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_16,GHA 16,Jordan Ayew,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Jordan Ayew,GHA 16,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_17,GHA 17,Andrew Ayew,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Andrew Ayew,GHA 17,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_18,GHA 18,Joseph Paintsil,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Joseph Paintsil,GHA 18,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_19,GHA 19,Osman Bukari,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Osman Bukari,GHA 19,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_2,GHA 2,Lawrence Ati Zigi,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Lawrence Ati Zigi,GHA 2,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_20,GHA 20,Antoine Semenyo,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Antoine Semenyo,GHA 20,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_3,GHA 3,Tariq Lamptey,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Tariq Lamptey,GHA 3,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_4,GHA 4,Mohammed Salisu,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Mohammed Salisu,GHA 4,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_5,GHA 5,Alidu Seidu,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Alidu Seidu,GHA 5,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_6,GHA 6,Alexander Djiku,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Alexander Djiku,GHA 6,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_7,GHA 7,Gideon Mensah,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Gideon Mensah,GHA 7,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_8,GHA 8,Caleb Yirenkyi,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Caleb Yirenkyi,GHA 8,https://scanini.app/teams/ghana
+panini_world_cup_2026__gha_9,GHA 9,Abdul Issahaku Fatawu,GHA,Ghana,standard,Panini FIFA World Cup 2026,player,Abdul Issahaku Fatawu,GHA 9,https://scanini.app/teams/ghana
+panini_world_cup_2026__hai_1,HAI 1,Team Logo,HAI,Haiti,foil,Panini FIFA World Cup 2026,team logo,Team Logo,HAI 1,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_10,HAI 10,Leverton Pierre,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Leverton Pierre,HAI 10,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_11,HAI 11,Danley Jean Jacques,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Danley Jean Jacques,HAI 11,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_12,HAI 12,Jean-Ricner Bellegarde,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Jean-Ricner Bellegarde,HAI 12,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_13,HAI 13,Team Photo,HAI,Haiti,standard,Panini FIFA World Cup 2026,team photo,Team Photo,HAI 13,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_14,HAI 14,Christopher Attys,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Christopher Attys,HAI 14,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_15,HAI 15,Derrick Etienne Jr,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Derrick Etienne Jr,HAI 15,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_16,HAI 16,Josue Casimir,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Josue Casimir,HAI 16,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_17,HAI 17,Ruben Providence,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Ruben Providence,HAI 17,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_18,HAI 18,Duckens Nazon,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Duckens Nazon,HAI 18,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_19,HAI 19,Louicius Deedson,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Louicius Deedson,HAI 19,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_2,HAI 2,Johny Placide,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Johny Placide,HAI 2,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_20,HAI 20,Frantzdy Pierrot,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Frantzdy Pierrot,HAI 20,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_3,HAI 3,Carlens Arcus,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Carlens Arcus,HAI 3,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_4,HAI 4,Martin Expérience,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Martin Expérience,HAI 4,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_5,HAI 5,Jean-Kevin Duverne,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Jean-Kevin Duverne,HAI 5,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_6,HAI 6,Ricardo Adé,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Ricardo Adé,HAI 6,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_7,HAI 7,Duke Lacroix,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Duke Lacroix,HAI 7,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_8,HAI 8,Garven Metusala,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Garven Metusala,HAI 8,https://scanini.app/teams/haiti
+panini_world_cup_2026__hai_9,HAI 9,Hannes Delcroix,HAI,Haiti,standard,Panini FIFA World Cup 2026,player,Hannes Delcroix,HAI 9,https://scanini.app/teams/haiti
+panini_world_cup_2026__irn_1,IRN 1,Team Logo,IRN,Iran,foil,Panini FIFA World Cup 2026,team logo,Team Logo,IRN 1,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_10,IRN 10,Saleh Hardani,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Saleh Hardani,IRN 10,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_11,IRN 11,Saeed Ezatolahi,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Saeed Ezatolahi,IRN 11,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_12,IRN 12,Saman Ghoddos,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Saman Ghoddos,IRN 12,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_13,IRN 13,Team Photo,IRN,Iran,standard,Panini FIFA World Cup 2026,team photo,Team Photo,IRN 13,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_14,IRN 14,Omid Noorafkan,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Omid Noorafkan,IRN 14,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_15,IRN 15,Roozbeh Cheshmi,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Roozbeh Cheshmi,IRN 15,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_16,IRN 16,Mohammad Mohebi,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Mohammad Mohebi,IRN 16,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_17,IRN 17,Sardar Azmoun,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Sardar Azmoun,IRN 17,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_18,IRN 18,Mehdi Taremi,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Mehdi Taremi,IRN 18,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_19,IRN 19,Alireza Jahanbakhsh,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Alireza Jahanbakhsh,IRN 19,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_2,IRN 2,Alireza Beiranvand,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Alireza Beiranvand,IRN 2,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_20,IRN 20,Ali Gholizadeh,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Ali Gholizadeh,IRN 20,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_3,IRN 3,Morteza Pouraliganji,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Morteza Pouraliganji,IRN 3,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_4,IRN 4,Ehsan Hajsafi,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Ehsan Hajsafi,IRN 4,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_5,IRN 5,Milad Mohammadi,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Milad Mohammadi,IRN 5,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_6,IRN 6,Shojae Khalilzadeh,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Shojae Khalilzadeh,IRN 6,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_7,IRN 7,Ramin Rezaeian,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Ramin Rezaeian,IRN 7,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_8,IRN 8,Hossein Kanaani,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Hossein Kanaani,IRN 8,https://scanini.app/teams/iran
+panini_world_cup_2026__irn_9,IRN 9,Sadegh Moharrami,IRN,Iran,standard,Panini FIFA World Cup 2026,player,Sadegh Moharrami,IRN 9,https://scanini.app/teams/iran
+panini_world_cup_2026__irq_1,IRQ 1,Team Logo,IRQ,Iraq,foil,Panini FIFA World Cup 2026,team logo,Team Logo,IRQ 1,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_10,IRQ 10,Amir Al-Ammari,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Amir Al-Ammari,IRQ 10,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_11,IRQ 11,Ibrahim Bavesh,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Ibrahim Bavesh,IRQ 11,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_12,IRQ 12,Ali Jasim,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Ali Jasim,IRQ 12,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_13,IRQ 13,Team Photo,IRQ,Iraq,standard,Panini FIFA World Cup 2026,team photo,Team Photo,IRQ 13,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_14,IRQ 14,Youssef Amyn,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Youssef Amyn,IRQ 14,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_15,IRQ 15,Aimar Sher,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Aimar Sher,IRQ 15,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_16,IRQ 16,Marko Farji,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Marko Farji,IRQ 16,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_17,IRQ 17,Osama Rashid,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Osama Rashid,IRQ 17,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_18,IRQ 18,Ali Al-Hamadi,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Ali Al-Hamadi,IRQ 18,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_19,IRQ 19,Aymen Hussein,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Aymen Hussein,IRQ 19,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_2,IRQ 2,Jalal Hassan,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Jalal Hassan,IRQ 2,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_20,IRQ 20,Mohanad Ali,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Mohanad Ali,IRQ 20,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_3,IRQ 3,Rebin Sulaka,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Rebin Sulaka,IRQ 3,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_4,IRQ 4,Hussein Ali,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Hussein Ali,IRQ 4,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_5,IRQ 5,Akam Hashem,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Akam Hashem,IRQ 5,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_6,IRQ 6,Merchas Doski,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Merchas Doski,IRQ 6,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_7,IRQ 7,Zaid Tahseen,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Zaid Tahseen,IRQ 7,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_8,IRQ 8,Manaf Younis,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Manaf Younis,IRQ 8,https://scanini.app/teams/iraq
+panini_world_cup_2026__irq_9,IRQ 9,Zidane Iqbal,IRQ,Iraq,standard,Panini FIFA World Cup 2026,player,Zidane Iqbal,IRQ 9,https://scanini.app/teams/iraq
+panini_world_cup_2026__jor_1,JOR 1,Team Logo,JOR,Jordan,foil,Panini FIFA World Cup 2026,team logo,Team Logo,JOR 1,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_10,JOR 10,Nizar Al-Rashdan,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Nizar Al-Rashdan,JOR 10,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_11,JOR 11,Noor Al-Rawabdeh,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Noor Al-Rawabdeh,JOR 11,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_12,JOR 12,Mohannad Abu Taha,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Mohannad Abu Taha,JOR 12,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_13,JOR 13,Team Photo,JOR,Jordan,standard,Panini FIFA World Cup 2026,team photo,Team Photo,JOR 13,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_14,JOR 14,Amer Jamous,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Amer Jamous,JOR 14,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_15,JOR 15,Musa Al-Taamari,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Musa Al-Taamari,JOR 15,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_16,JOR 16,Yazan Al-Naimat,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Yazan Al-Naimat,JOR 16,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_17,JOR 17,Mahmoud Al-Mardi,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Mahmoud Al-Mardi,JOR 17,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_18,JOR 18,Ali Olwan,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Ali Olwan,JOR 18,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_19,JOR 19,Mohammad Abu Zrayq,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Mohammad Abu Zrayq,JOR 19,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_2,JOR 2,Yazeed Abulaila,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Yazeed Abulaila,JOR 2,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_20,JOR 20,Ibrahim Sabra,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Ibrahim Sabra,JOR 20,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_3,JOR 3,Ihsan Haddad,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Ihsan Haddad,JOR 3,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_4,JOR 4,Mohammad Abu Hashish,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Mohammad Abu Hashish,JOR 4,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_5,JOR 5,Yazan Al-Arab,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Yazan Al-Arab,JOR 5,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_6,JOR 6,Abdallah Nasib,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Abdallah Nasib,JOR 6,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_7,JOR 7,Saleem Obaid,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Saleem Obaid,JOR 7,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_8,JOR 8,Mohammad Abualnadi,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Mohammad Abualnadi,JOR 8,https://scanini.app/teams/jordan
+panini_world_cup_2026__jor_9,JOR 9,Ibrahim Saadeh,JOR,Jordan,standard,Panini FIFA World Cup 2026,player,Ibrahim Saadeh,JOR 9,https://scanini.app/teams/jordan
+panini_world_cup_2026__jpn_1,JPN 1,Team Logo,JPN,Japan,foil,Panini FIFA World Cup 2026,team logo,Team Logo,JPN 1,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_10,JPN 10,Ao Tanaka,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Ao Tanaka,JPN 10,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_11,JPN 11,Daichi Kamada,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Daichi Kamada,JPN 11,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_12,JPN 12,Takefusa Kubo,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Takefusa Kubo,JPN 12,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_13,JPN 13,Team Photo,JPN,Japan,standard,Panini FIFA World Cup 2026,team photo,Team Photo,JPN 13,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_14,JPN 14,Ritsu Doan,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Ritsu Doan,JPN 14,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_15,JPN 15,Keito Nakamura,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Keito Nakamura,JPN 15,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_16,JPN 16,Takumi Minamino,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Takumi Minamino,JPN 16,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_17,JPN 17,Shuto Machino,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Shuto Machino,JPN 17,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_18,JPN 18,Junya Ito,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Junya Ito,JPN 18,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_19,JPN 19,Koki Ogawa,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Koki Ogawa,JPN 19,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_2,JPN 2,Zion Suzuki,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Zion Suzuki,JPN 2,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_20,JPN 20,Ayase Ueda,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Ayase Ueda,JPN 20,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_3,JPN 3,Henry Heroki Mochizuki,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Henry Heroki Mochizuki,JPN 3,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_4,JPN 4,Ayumu Seko,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Ayumu Seko,JPN 4,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_5,JPN 5,Junnosuke Suzuki,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Junnosuke Suzuki,JPN 5,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_6,JPN 6,Shogo Taniguchi,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Shogo Taniguchi,JPN 6,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_7,JPN 7,Tsuyoshi Watanabe,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Tsuyoshi Watanabe,JPN 7,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_8,JPN 8,Kaishu Sano,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Kaishu Sano,JPN 8,https://scanini.app/teams/japan
+panini_world_cup_2026__jpn_9,JPN 9,Yuki Soma,JPN,Japan,standard,Panini FIFA World Cup 2026,player,Yuki Soma,JPN 9,https://scanini.app/teams/japan
+panini_world_cup_2026__kor_1,KOR 1,Team Logo,KOR,South Korea,foil,Panini FIFA World Cup 2026,team logo,Team Logo,KOR 1,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_10,KOR 10,Jae-sung Lee,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Jae-sung Lee,KOR 10,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_11,KOR 11,In-beom Hwang,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,In-beom Hwang,KOR 11,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_12,KOR 12,Kang-in Lee,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Kang-in Lee,KOR 12,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_13,KOR 13,Team Photo,KOR,South Korea,standard,Panini FIFA World Cup 2026,team photo,Team Photo,KOR 13,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_14,KOR 14,Seung-ho Paik,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Seung-ho Paik,KOR 14,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_15,KOR 15,Jens Castrop,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Jens Castrop,KOR 15,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_16,KOR 16,Dongg-yeong Lee,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Dongg-yeong Lee,KOR 16,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_17,KOR 17,Gue-sung Cho,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Gue-sung Cho,KOR 17,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_18,KOR 18,Heung-min Son,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Heung-min Son,KOR 18,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_19,KOR 19,Hee-chan Hwang,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Hee-chan Hwang,KOR 19,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_2,KOR 2,Hyeon-woo Jo,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Hyeon-woo Jo,KOR 2,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_20,KOR 20,Hyeon-Gyu Oh,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Hyeon-Gyu Oh,KOR 20,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_3,KOR 3,Seung-Gyu Kim,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Seung-Gyu Kim,KOR 3,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_4,KOR 4,Min-jae Kim,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Min-jae Kim,KOR 4,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_5,KOR 5,Yu-min Cho,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Yu-min Cho,KOR 5,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_6,KOR 6,Young-woo Seol,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Young-woo Seol,KOR 6,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_7,KOR 7,Han-beom Lee,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Han-beom Lee,KOR 7,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_8,KOR 8,Tae-seok Lee,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Tae-seok Lee,KOR 8,https://scanini.app/teams/south-korea
+panini_world_cup_2026__kor_9,KOR 9,Myung-jae Lee,KOR,South Korea,standard,Panini FIFA World Cup 2026,player,Myung-jae Lee,KOR 9,https://scanini.app/teams/south-korea
+panini_world_cup_2026__ksa_1,KSA 1,Team Logo,KSA,Saudi Arabia,foil,Panini FIFA World Cup 2026,team logo,Team Logo,KSA 1,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_10,KSA 10,Ziyad Aljohani,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Ziyad Aljohani,KSA 10,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_11,KSA 11,Abdullah Alkhaibari,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Abdullah Alkhaibari,KSA 11,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_12,KSA 12,Nasser Aldawsari,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Nasser Aldawsari,KSA 12,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_13,KSA 13,Team Photo,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,team photo,Team Photo,KSA 13,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_14,KSA 14,Saleh Abu Alshamat,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Saleh Abu Alshamat,KSA 14,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_15,KSA 15,Marwan Alsahafi,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Marwan Alsahafi,KSA 15,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_16,KSA 16,Salem Aldawsari,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Salem Aldawsari,KSA 16,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_17,KSA 17,Abdulrahman Al-Aboud,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Abdulrahman Al-Aboud,KSA 17,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_18,KSA 18,Feras Akbrikan,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Feras Akbrikan,KSA 18,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_19,KSA 19,Saleh Alshehri,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Saleh Alshehri,KSA 19,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_2,KSA 2,Nawaf Alaqidi,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Nawaf Alaqidi,KSA 2,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_20,KSA 20,Abdullah Al-Hamdan,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Abdullah Al-Hamdan,KSA 20,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_3,KSA 3,Abdulrahman Al-Sanbi,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Abdulrahman Al-Sanbi,KSA 3,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_4,KSA 4,Saud Abdulhamid,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Saud Abdulhamid,KSA 4,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_5,KSA 5,Nawaf Bouwashl,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Nawaf Bouwashl,KSA 5,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_6,KSA 6,Jihad Thakri,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Jihad Thakri,KSA 6,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_7,KSA 7,Moteb Al-Harbi,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Moteb Al-Harbi,KSA 7,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_8,KSA 8,Hassan Altambakti,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Hassan Altambakti,KSA 8,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__ksa_9,KSA 9,Musab Aljuwayr,KSA,Saudi Arabia,standard,Panini FIFA World Cup 2026,player,Musab Aljuwayr,KSA 9,https://scanini.app/teams/saudi-arabia
+panini_world_cup_2026__mar_1,MAR 1,Team Logo,MAR,Morocco,foil,Panini FIFA World Cup 2026,team logo,Team Logo,MAR 1,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_10,MAR 10,Sofyan Amrabat,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Sofyan Amrabat,MAR 10,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_11,MAR 11,Azzedine Ounahi,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Azzedine Ounahi,MAR 11,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_12,MAR 12,Eliesse Ben Seghir,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Eliesse Ben Seghir,MAR 12,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_13,MAR 13,Team Photo,MAR,Morocco,standard,Panini FIFA World Cup 2026,team photo,Team Photo,MAR 13,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_14,MAR 14,Bilal El Khannouss,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Bilal El Khannouss,MAR 14,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_15,MAR 15,Ismael Saibari,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Ismael Saibari,MAR 15,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_16,MAR 16,Youssef En-Nesyri,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Youssef En-Nesyri,MAR 16,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_17,MAR 17,Abde Ezzalzouli,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Abde Ezzalzouli,MAR 17,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_18,MAR 18,Soufiane Rahimi,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Soufiane Rahimi,MAR 18,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_19,MAR 19,Brahim Diaz,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Brahim Diaz,MAR 19,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_2,MAR 2,Yassine Bounou,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Yassine Bounou,MAR 2,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_20,MAR 20,Ayoub El Kaabi,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Ayoub El Kaabi,MAR 20,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_3,MAR 3,Munir El Kajoui,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Munir El Kajoui,MAR 3,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_4,MAR 4,Achraf Hakimi,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Achraf Hakimi,MAR 4,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_5,MAR 5,Noussair Mazraoui,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Noussair Mazraoui,MAR 5,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_6,MAR 6,Nayef Aguerd,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Nayef Aguerd,MAR 6,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_7,MAR 7,Roman Saiss,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Roman Saiss,MAR 7,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_8,MAR 8,Jawad El Yamio,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Jawad El Yamio,MAR 8,https://scanini.app/teams/morocco
+panini_world_cup_2026__mar_9,MAR 9,Adam Masina,MAR,Morocco,standard,Panini FIFA World Cup 2026,player,Adam Masina,MAR 9,https://scanini.app/teams/morocco
+panini_world_cup_2026__mex_1,MEX 1,Team Logo,MEX,Mexico,foil,Panini FIFA World Cup 2026,team logo,Team Logo,MEX 1,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_10,MEX 10,Edson Alvarez,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Edson Alvarez,MEX 10,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_11,MEX 11,Orbelin Pineda,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Orbelin Pineda,MEX 11,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_12,MEX 12,Marcel Ruiz,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Marcel Ruiz,MEX 12,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_13,MEX 13,Team Photo,MEX,Mexico,standard,Panini FIFA World Cup 2026,team photo,Team Photo,MEX 13,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_14,MEX 14,Érick Sánchez,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Érick Sánchez,MEX 14,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_15,MEX 15,Hirving Lozano,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Hirving Lozano,MEX 15,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_16,MEX 16,Santiago Giménez,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Santiago Giménez,MEX 16,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_17,MEX 17,Raúl Jiménez,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Raúl Jiménez,MEX 17,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_18,MEX 18,Alexis Vega,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Alexis Vega,MEX 18,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_19,MEX 19,Roberto Alvarado,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Roberto Alvarado,MEX 19,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_2,MEX 2,Luis Malagón,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Luis Malagón,MEX 2,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_20,MEX 20,Cesar Huerta,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Cesar Huerta,MEX 20,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_3,MEX 3,Johan Vasquez,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Johan Vasquez,MEX 3,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_4,MEX 4,Jorge Sánchez,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Jorge Sánchez,MEX 4,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_5,MEX 5,Cesar Montes,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Cesar Montes,MEX 5,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_6,MEX 6,Jesus Gallardo,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Jesus Gallardo,MEX 6,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_7,MEX 7,Israel Reyes,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Israel Reyes,MEX 7,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_8,MEX 8,Diego Lainez,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Diego Lainez,MEX 8,https://scanini.app/teams/mexico
+panini_world_cup_2026__mex_9,MEX 9,Carlos Rodriguez,MEX,Mexico,standard,Panini FIFA World Cup 2026,player,Carlos Rodriguez,MEX 9,https://scanini.app/teams/mexico
+panini_world_cup_2026__ned_1,NED 1,Team Logo,NED,Netherlands,foil,Panini FIFA World Cup 2026,team logo,Team Logo,NED 1,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_10,NED 10,Tijjani Reijnders,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Tijjani Reijnders,NED 10,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_11,NED 11,Ryan Gravenberch,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Ryan Gravenberch,NED 11,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_12,NED 12,Teun Koopmeiners,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Teun Koopmeiners,NED 12,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_13,NED 13,Team Photo,NED,Netherlands,standard,Panini FIFA World Cup 2026,team photo,Team Photo,NED 13,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_14,NED 14,Frenkie de Jong,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Frenkie de Jong,NED 14,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_15,NED 15,Xavi Simons,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Xavi Simons,NED 15,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_16,NED 16,Justin Kluivert,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Justin Kluivert,NED 16,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_17,NED 17,Memphis Depay,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Memphis Depay,NED 17,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_18,NED 18,Donyell Malen,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Donyell Malen,NED 18,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_19,NED 19,Wout Weghorst,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Wout Weghorst,NED 19,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_2,NED 2,Bart Verbruggen,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Bart Verbruggen,NED 2,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_20,NED 20,Cody Gakpo,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Cody Gakpo,NED 20,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_3,NED 3,Virgil van Dijk,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Virgil van Dijk,NED 3,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_4,NED 4,Micky van de Ven,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Micky van de Ven,NED 4,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_5,NED 5,Jurrien Timber,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Jurrien Timber,NED 5,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_6,NED 6,Denzel Dumfries,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Denzel Dumfries,NED 6,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_7,NED 7,Nathan Aké,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Nathan Aké,NED 7,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_8,NED 8,Jeremie Frimpong,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Jeremie Frimpong,NED 8,https://scanini.app/teams/netherlands
+panini_world_cup_2026__ned_9,NED 9,Jan Paul van Hecke,NED,Netherlands,standard,Panini FIFA World Cup 2026,player,Jan Paul van Hecke,NED 9,https://scanini.app/teams/netherlands
+panini_world_cup_2026__nor_1,NOR 1,Team Logo,NOR,Norway,foil,Panini FIFA World Cup 2026,team logo,Team Logo,NOR 1,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_10,NOR 10,Martin Ødegaard,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Martin Ødegaard,NOR 10,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_11,NOR 11,Sander Berge,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Sander Berge,NOR 11,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_12,NOR 12,Andreas Schjelderup,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Andreas Schjelderup,NOR 12,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_13,NOR 13,Team Photo,NOR,Norway,standard,Panini FIFA World Cup 2026,team photo,Team Photo,NOR 13,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_14,NOR 14,Patrick Berg,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Patrick Berg,NOR 14,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_15,NOR 15,Erling Haaland,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Erling Haaland,NOR 15,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_16,NOR 16,Alexander Sørloth,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Alexander Sørloth,NOR 16,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_17,NOR 17,Aron Dønnum,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Aron Dønnum,NOR 17,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_18,NOR 18,Jorgen Strand Larsen,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Jorgen Strand Larsen,NOR 18,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_19,NOR 19,Antonio Nusa,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Antonio Nusa,NOR 19,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_2,NOR 2,Orjan Nyland,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Orjan Nyland,NOR 2,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_20,NOR 20,Oscar Bobb,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Oscar Bobb,NOR 20,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_3,NOR 3,Julian Ryerson,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Julian Ryerson,NOR 3,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_4,NOR 4,Leo Ostigård,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Leo Ostigård,NOR 4,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_5,NOR 5,Kristoffer Vassbakk Ajer,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Kristoffer Vassbakk Ajer,NOR 5,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_6,NOR 6,Marcus Holmgren Pedersen,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Marcus Holmgren Pedersen,NOR 6,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_7,NOR 7,David Møller Wolfe,NOR,Norway,standard,Panini FIFA World Cup 2026,player,David Møller Wolfe,NOR 7,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_8,NOR 8,Torbjørn Heggem,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Torbjørn Heggem,NOR 8,https://scanini.app/teams/norway
+panini_world_cup_2026__nor_9,NOR 9,Morten Thorsby,NOR,Norway,standard,Panini FIFA World Cup 2026,player,Morten Thorsby,NOR 9,https://scanini.app/teams/norway
+panini_world_cup_2026__nzl_1,NZL 1,Team Logo,NZL,New Zealand,foil,Panini FIFA World Cup 2026,team logo,Team Logo,NZL 1,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_10,NZL 10,Joe Bell,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Joe Bell,NZL 10,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_11,NZL 11,Sarpreet Singh,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Sarpreet Singh,NZL 11,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_12,NZL 12,Ryan Thomas,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Ryan Thomas,NZL 12,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_13,NZL 13,Team Photo,NZL,New Zealand,standard,Panini FIFA World Cup 2026,team photo,Team Photo,NZL 13,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_14,NZL 14,Matthew Garbett,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Matthew Garbett,NZL 14,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_15,NZL 15,Marko Stamenić,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Marko Stamenić,NZL 15,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_16,NZL 16,Ben Old,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Ben Old,NZL 16,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_17,NZL 17,Chris Wood,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Chris Wood,NZL 17,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_18,NZL 18,Elijah Just,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Elijah Just,NZL 18,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_19,NZL 19,Callum McCowatt,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Callum McCowatt,NZL 19,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_2,NZL 2,Max Crocombe Payne,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Max Crocombe Payne,NZL 2,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_20,NZL 20,Kosta Barbarouses,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Kosta Barbarouses,NZL 20,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_3,NZL 3,Alex Paulsen,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Alex Paulsen,NZL 3,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_4,NZL 4,Michael Boxall,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Michael Boxall,NZL 4,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_5,NZL 5,Liberato Cacace,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Liberato Cacace,NZL 5,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_6,NZL 6,Tim Payne,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Tim Payne,NZL 6,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_7,NZL 7,Tyler Bindon,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Tyler Bindon,NZL 7,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_8,NZL 8,Francis de Vries,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Francis de Vries,NZL 8,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__nzl_9,NZL 9,Finn Surman,NZL,New Zealand,standard,Panini FIFA World Cup 2026,player,Finn Surman,NZL 9,https://scanini.app/teams/new-zealand
+panini_world_cup_2026__pan_1,PAN 1,Team Logo,PAN,Panama,foil,Panini FIFA World Cup 2026,team logo,Team Logo,PAN 1,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_10,PAN 10,Cristian Martinez,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Cristian Martinez,PAN 10,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_11,PAN 11,Aníbal Godoy,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Aníbal Godoy,PAN 11,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_12,PAN 12,Adalberto Carrasquilla,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Adalberto Carrasquilla,PAN 12,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_13,PAN 13,Team Photo,PAN,Panama,standard,Panini FIFA World Cup 2026,team photo,Team Photo,PAN 13,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_14,PAN 14,Édgar Bárcenas,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Édgar Bárcenas,PAN 14,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_15,PAN 15,Carlos Harvey,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Carlos Harvey,PAN 15,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_16,PAN 16,Ismael Díaz,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Ismael Díaz,PAN 16,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_17,PAN 17,Jose Fajardo,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Jose Fajardo,PAN 17,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_18,PAN 18,Cecilio Waterman,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Cecilio Waterman,PAN 18,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_19,PAN 19,Jose Luiz Rodriguez,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Jose Luiz Rodriguez,PAN 19,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_2,PAN 2,Orlando Mosquera,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Orlando Mosquera,PAN 2,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_20,PAN 20,Alberto Quintero,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Alberto Quintero,PAN 20,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_3,PAN 3,Luis Mejia,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Luis Mejia,PAN 3,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_4,PAN 4,Fidel Escobar,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Fidel Escobar,PAN 4,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_5,PAN 5,Andres Andrade,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Andres Andrade,PAN 5,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_6,PAN 6,Michael Amir Murillo,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Michael Amir Murillo,PAN 6,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_7,PAN 7,Eric Davis,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Eric Davis,PAN 7,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_8,PAN 8,Jose Cordoba,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Jose Cordoba,PAN 8,https://scanini.app/teams/panama
+panini_world_cup_2026__pan_9,PAN 9,Cesar Blackman,PAN,Panama,standard,Panini FIFA World Cup 2026,player,Cesar Blackman,PAN 9,https://scanini.app/teams/panama
+panini_world_cup_2026__par_1,PAR 1,Team Logo,PAR,Paraguay,foil,Panini FIFA World Cup 2026,team logo,Team Logo,PAR 1,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_10,PAR 10,Diego Gomez,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Diego Gomez,PAR 10,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_11,PAR 11,Damián Bobadilla,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Damián Bobadilla,PAR 11,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_12,PAR 12,Andres Cubas,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Andres Cubas,PAR 12,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_13,PAR 13,Team Photo,PAR,Paraguay,standard,Panini FIFA World Cup 2026,team photo,Team Photo,PAR 13,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_14,PAR 14,Matias Galarza Fonda,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Matias Galarza Fonda,PAR 14,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_15,PAR 15,Julio Enciso,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Julio Enciso,PAR 15,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_16,PAR 16,Alejandro Romero Gamarra,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Alejandro Romero Gamarra,PAR 16,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_17,PAR 17,Miguel Almirón,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Miguel Almirón,PAR 17,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_18,PAR 18,Ramon Sosa,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Ramon Sosa,PAR 18,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_19,PAR 19,Angel Romero,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Angel Romero,PAR 19,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_2,PAR 2,Roberto Fernandez,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Roberto Fernandez,PAR 2,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_20,PAR 20,Antonio Sanabria,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Antonio Sanabria,PAR 20,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_3,PAR 3,Orlando Gill,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Orlando Gill,PAR 3,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_4,PAR 4,Gustavo Gomez,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Gustavo Gomez,PAR 4,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_5,PAR 5,Fabián Balbuena,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Fabián Balbuena,PAR 5,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_6,PAR 6,Juan José Cáceres,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Juan José Cáceres,PAR 6,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_7,PAR 7,Omar Alderete,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Omar Alderete,PAR 7,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_8,PAR 8,Junior Alonso,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Junior Alonso,PAR 8,https://scanini.app/teams/paraguay
+panini_world_cup_2026__par_9,PAR 9,Mathías Villasanti,PAR,Paraguay,standard,Panini FIFA World Cup 2026,player,Mathías Villasanti,PAR 9,https://scanini.app/teams/paraguay
+panini_world_cup_2026__por_1,POR 1,Team Logo,POR,Portugal,foil,Panini FIFA World Cup 2026,team logo,Team Logo,POR 1,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_10,POR 10,Bruno Fernandes,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Bruno Fernandes,POR 10,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_11,POR 11,Ruben Neves,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Ruben Neves,POR 11,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_12,POR 12,Vitinha,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Vitinha,POR 12,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_13,POR 13,Team Photo,POR,Portugal,standard,Panini FIFA World Cup 2026,team photo,Team Photo,POR 13,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_14,POR 14,João Neves,POR,Portugal,standard,Panini FIFA World Cup 2026,player,João Neves,POR 14,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_15,POR 15,Cristiano Ronaldo,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Cristiano Ronaldo,POR 15,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_16,POR 16,Francisco Trincao,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Francisco Trincao,POR 16,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_17,POR 17,João Felix,POR,Portugal,standard,Panini FIFA World Cup 2026,player,João Felix,POR 17,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_18,POR 18,Gonçalo Ramos,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Gonçalo Ramos,POR 18,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_19,POR 19,Pedro Neto,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Pedro Neto,POR 19,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_2,POR 2,Diogo Costa,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Diogo Costa,POR 2,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_20,POR 20,Rafael Leão,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Rafael Leão,POR 20,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_3,POR 3,Jose Sa,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Jose Sa,POR 3,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_4,POR 4,Ruben Dias,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Ruben Dias,POR 4,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_5,POR 5,João Cancelo,POR,Portugal,standard,Panini FIFA World Cup 2026,player,João Cancelo,POR 5,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_6,POR 6,Diogo Dalot,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Diogo Dalot,POR 6,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_7,POR 7,Nuno Mendes,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Nuno Mendes,POR 7,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_8,POR 8,Gonçalo Inácio,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Gonçalo Inácio,POR 8,https://scanini.app/teams/portugal
+panini_world_cup_2026__por_9,POR 9,Bernardo Silva,POR,Portugal,standard,Panini FIFA World Cup 2026,player,Bernardo Silva,POR 9,https://scanini.app/teams/portugal
+panini_world_cup_2026__qat_1,QAT 1,Team Logo,QAT,Qatar,foil,Panini FIFA World Cup 2026,team logo,Team Logo,QAT 1,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_10,QAT 10,Karim Boudiaf,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Karim Boudiaf,QAT 10,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_11,QAT 11,Assim Madibo,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Assim Madibo,QAT 11,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_12,QAT 12,Ahmed Fatehi,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Ahmed Fatehi,QAT 12,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_13,QAT 13,Team Photo,QAT,Qatar,standard,Panini FIFA World Cup 2026,team photo,Team Photo,QAT 13,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_14,QAT 14,Mohammed Waad,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Mohammed Waad,QAT 14,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_15,QAT 15,Abdulaziz Hatem,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Abdulaziz Hatem,QAT 15,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_16,QAT 16,Hassan Al-Haydos,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Hassan Al-Haydos,QAT 16,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_17,QAT 17,Edmilson Junior,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Edmilson Junior,QAT 17,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_18,QAT 18,Akram Hassan Afif,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Akram Hassan Afif,QAT 18,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_19,QAT 19,Ahmed Al Ganehi,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Ahmed Al Ganehi,QAT 19,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_2,QAT 2,Meshaal Barsham,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Meshaal Barsham,QAT 2,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_20,QAT 20,Almoez Ali,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Almoez Ali,QAT 20,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_3,QAT 3,Sultan Albrake,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Sultan Albrake,QAT 3,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_4,QAT 4,Lucas Mendes,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Lucas Mendes,QAT 4,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_5,QAT 5,Homam Ahmed,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Homam Ahmed,QAT 5,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_6,QAT 6,Boualem Khoukhi,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Boualem Khoukhi,QAT 6,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_7,QAT 7,Pedro Miguel,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Pedro Miguel,QAT 7,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_8,QAT 8,Tarek Salman,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Tarek Salman,QAT 8,https://scanini.app/teams/qatar
+panini_world_cup_2026__qat_9,QAT 9,Mohamed Al-Mannai,QAT,Qatar,standard,Panini FIFA World Cup 2026,player,Mohamed Al-Mannai,QAT 9,https://scanini.app/teams/qatar
+panini_world_cup_2026__rsa_1,RSA 1,Team Logo,RSA,South Africa,foil,Panini FIFA World Cup 2026,team logo,Team Logo,RSA 1,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_10,RSA 10,Nkosinathi Sibisi,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Nkosinathi Sibisi,RSA 10,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_11,RSA 11,Teboho Mokoena,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Teboho Mokoena,RSA 11,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_12,RSA 12,Thalente Mbatha,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Thalente Mbatha,RSA 12,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_13,RSA 13,Team Photo,RSA,South Africa,standard,Panini FIFA World Cup 2026,team photo,Team Photo,RSA 13,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_14,RSA 14,Bathasi Aubaas,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Bathasi Aubaas,RSA 14,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_15,RSA 15,Yaya Sithole,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Yaya Sithole,RSA 15,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_16,RSA 16,Sipho Mbule,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Sipho Mbule,RSA 16,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_17,RSA 17,Lyle Foster,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Lyle Foster,RSA 17,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_18,RSA 18,Iqraam Rayners,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Iqraam Rayners,RSA 18,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_19,RSA 19,Mohau Nkota,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Mohau Nkota,RSA 19,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_2,RSA 2,Ronwen Williams,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Ronwen Williams,RSA 2,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_20,RSA 20,Oswin Appollis,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Oswin Appollis,RSA 20,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_3,RSA 3,Sipho Chaine,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Sipho Chaine,RSA 3,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_4,RSA 4,Aubrey Modiba,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Aubrey Modiba,RSA 4,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_5,RSA 5,Samukele Kabini,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Samukele Kabini,RSA 5,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_6,RSA 6,Mbekezeli Mbokazi,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Mbekezeli Mbokazi,RSA 6,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_7,RSA 7,Khulumani Ndamane,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Khulumani Ndamane,RSA 7,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_8,RSA 8,Siyabonga Ngezana,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Siyabonga Ngezana,RSA 8,https://scanini.app/teams/south-africa
+panini_world_cup_2026__rsa_9,RSA 9,Khuliso Mudau,RSA,South Africa,standard,Panini FIFA World Cup 2026,player,Khuliso Mudau,RSA 9,https://scanini.app/teams/south-africa
+panini_world_cup_2026__sco_1,SCO 1,Team Logo,SCO,Scotland,foil,Panini FIFA World Cup 2026,team logo,Team Logo,SCO 1,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_10,SCO 10,Grant Hanley,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Grant Hanley,SCO 10,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_11,SCO 11,Scott McTominay,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Scott McTominay,SCO 11,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_12,SCO 12,Billy Gilmour,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Billy Gilmour,SCO 12,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_13,SCO 13,Team Photo,SCO,Scotland,standard,Panini FIFA World Cup 2026,team photo,Team Photo,SCO 13,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_14,SCO 14,Lewis Ferguson,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Lewis Ferguson,SCO 14,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_15,SCO 15,Ryan Christie,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Ryan Christie,SCO 15,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_16,SCO 16,Kenny McLean,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Kenny McLean,SCO 16,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_17,SCO 17,John McGinn,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,John McGinn,SCO 17,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_18,SCO 18,Lyndon Dykes,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Lyndon Dykes,SCO 18,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_19,SCO 19,Che Adams,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Che Adams,SCO 19,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_2,SCO 2,Angus Gunn,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Angus Gunn,SCO 2,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_20,SCO 20,Ben Gannon-Doak,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Ben Gannon-Doak,SCO 20,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_3,SCO 3,Jack Hendry,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Jack Hendry,SCO 3,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_4,SCO 4,Kieran Tierney,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Kieran Tierney,SCO 4,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_5,SCO 5,Aaron Hickey,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Aaron Hickey,SCO 5,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_6,SCO 6,Andrew Robertson,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Andrew Robertson,SCO 6,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_7,SCO 7,Scott McKenna,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Scott McKenna,SCO 7,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_8,SCO 8,John Souttar,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,John Souttar,SCO 8,https://scanini.app/teams/scotland
+panini_world_cup_2026__sco_9,SCO 9,Anthony Ralston,SCO,Scotland,standard,Panini FIFA World Cup 2026,player,Anthony Ralston,SCO 9,https://scanini.app/teams/scotland
+panini_world_cup_2026__sen_1,SEN 1,Team Logo,SEN,Senegal,foil,Panini FIFA World Cup 2026,team logo,Team Logo,SEN 1,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_10,SEN 10,Pape Matar Sarr,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Pape Matar Sarr,SEN 10,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_11,SEN 11,Pape Gueye,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Pape Gueye,SEN 11,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_12,SEN 12,Habib Diarra,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Habib Diarra,SEN 12,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_13,SEN 13,Team Photo,SEN,Senegal,standard,Panini FIFA World Cup 2026,team photo,Team Photo,SEN 13,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_14,SEN 14,Lamine Camara,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Lamine Camara,SEN 14,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_15,SEN 15,Sadio Mane,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Sadio Mane,SEN 15,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_16,SEN 16,Ismaïla Sarr,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Ismaïla Sarr,SEN 16,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_17,SEN 17,Boulaye Dia,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Boulaye Dia,SEN 17,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_18,SEN 18,Iliman Ndiaye,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Iliman Ndiaye,SEN 18,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_19,SEN 19,Nicolas Jackson,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Nicolas Jackson,SEN 19,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_2,SEN 2,Edouard Mendy,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Edouard Mendy,SEN 2,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_20,SEN 20,Krepin Diatta,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Krepin Diatta,SEN 20,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_3,SEN 3,Yehvann Diouf,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Yehvann Diouf,SEN 3,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_4,SEN 4,Moussa Niakhaté,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Moussa Niakhaté,SEN 4,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_5,SEN 5,Abdoulaye Seck,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Abdoulaye Seck,SEN 5,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_6,SEN 6,Ismail Jakobs,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Ismail Jakobs,SEN 6,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_7,SEN 7,El Hadji Malick Diouf,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,El Hadji Malick Diouf,SEN 7,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_8,SEN 8,Kalidou Koulibaly,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Kalidou Koulibaly,SEN 8,https://scanini.app/teams/senegal
+panini_world_cup_2026__sen_9,SEN 9,Idrissa Gana Gueye,SEN,Senegal,standard,Panini FIFA World Cup 2026,player,Idrissa Gana Gueye,SEN 9,https://scanini.app/teams/senegal
+panini_world_cup_2026__sui_1,SUI 1,Team Logo,SUI,Switzerland,foil,Panini FIFA World Cup 2026,team logo,Team Logo,SUI 1,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_10,SUI 10,Denis Zakaria,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Denis Zakaria,SUI 10,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_11,SUI 11,Remo Freuler,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Remo Freuler,SUI 11,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_12,SUI 12,Fabian Rieder,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Fabian Rieder,SUI 12,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_13,SUI 13,Team Photo,SUI,Switzerland,standard,Panini FIFA World Cup 2026,team photo,Team Photo,SUI 13,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_14,SUI 14,Ardon Jashari,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Ardon Jashari,SUI 14,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_15,SUI 15,Johan Manzambi,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Johan Manzambi,SUI 15,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_16,SUI 16,Michel Aebischer,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Michel Aebischer,SUI 16,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_17,SUI 17,Breel Embolo,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Breel Embolo,SUI 17,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_18,SUI 18,Ruben Vargas,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Ruben Vargas,SUI 18,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_19,SUI 19,Dan Ndoye,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Dan Ndoye,SUI 19,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_2,SUI 2,Gregor Kobel,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Gregor Kobel,SUI 2,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_20,SUI 20,Zeki Amdouni,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Zeki Amdouni,SUI 20,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_3,SUI 3,Yvon Mvogo,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Yvon Mvogo,SUI 3,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_4,SUI 4,Manuel Akanji,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Manuel Akanji,SUI 4,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_5,SUI 5,Ricardo Rodriguez,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Ricardo Rodriguez,SUI 5,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_6,SUI 6,Nico Elvedi,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Nico Elvedi,SUI 6,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_7,SUI 7,Aurèle Amenda,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Aurèle Amenda,SUI 7,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_8,SUI 8,Silvan Widmer,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Silvan Widmer,SUI 8,https://scanini.app/teams/switzerland
+panini_world_cup_2026__sui_9,SUI 9,Granit Xhaka,SUI,Switzerland,standard,Panini FIFA World Cup 2026,player,Granit Xhaka,SUI 9,https://scanini.app/teams/switzerland
+panini_world_cup_2026__swe_1,SWE 1,Team Logo,SWE,Sweden,foil,Panini FIFA World Cup 2026,team logo,Team Logo,SWE 1,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_10,SWE 10,Jesper Karlström,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Jesper Karlström,SWE 10,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_11,SWE 11,Yasin Ayari,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Yasin Ayari,SWE 11,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_12,SWE 12,Mattias Svanberg,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Mattias Svanberg,SWE 12,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_13,SWE 13,Team Photo,SWE,Sweden,standard,Panini FIFA World Cup 2026,team photo,Team Photo,SWE 13,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_14,SWE 14,Daniel Svensson,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Daniel Svensson,SWE 14,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_15,SWE 15,Ken Sema,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Ken Sema,SWE 15,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_16,SWE 16,Roony Bardghji,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Roony Bardghji,SWE 16,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_17,SWE 17,Dejan Kulusevski,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Dejan Kulusevski,SWE 17,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_18,SWE 18,Anthony Elanga,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Anthony Elanga,SWE 18,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_19,SWE 19,Alexander Isak,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Alexander Isak,SWE 19,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_2,SWE 2,Victor Johansson,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Victor Johansson,SWE 2,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_20,SWE 20,Viktor Gyökeres,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Viktor Gyökeres,SWE 20,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_3,SWE 3,Isak Hien,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Isak Hien,SWE 3,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_4,SWE 4,Gabriel Gudmundsson,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Gabriel Gudmundsson,SWE 4,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_5,SWE 5,Emil Holm,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Emil Holm,SWE 5,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_6,SWE 6,Victor Nilsson Lindelöf,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Victor Nilsson Lindelöf,SWE 6,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_7,SWE 7,Gustaf Lagerbielke,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Gustaf Lagerbielke,SWE 7,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_8,SWE 8,Lucas Bergvall,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Lucas Bergvall,SWE 8,https://scanini.app/teams/sweden
+panini_world_cup_2026__swe_9,SWE 9,Hugo Larsson,SWE,Sweden,standard,Panini FIFA World Cup 2026,player,Hugo Larsson,SWE 9,https://scanini.app/teams/sweden
+panini_world_cup_2026__tun_1,TUN 1,Team Logo,TUN,Tunisia,foil,Panini FIFA World Cup 2026,team logo,Team Logo,TUN 1,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_10,TUN 10,Aissa Laidouni,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Aissa Laidouni,TUN 10,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_11,TUN 11,Ferjani Sassi,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Ferjani Sassi,TUN 11,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_12,TUN 12,Mohamed Ali Ben Romdhane,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Mohamed Ali Ben Romdhane,TUN 12,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_13,TUN 13,Team Photo,TUN,Tunisia,standard,Panini FIFA World Cup 2026,team photo,Team Photo,TUN 13,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_14,TUN 14,Hannibal Mejbri,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Hannibal Mejbri,TUN 14,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_15,TUN 15,Elias Achouri,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Elias Achouri,TUN 15,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_16,TUN 16,Elias Saad,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Elias Saad,TUN 16,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_17,TUN 17,Hazem Mastouri,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Hazem Mastouri,TUN 17,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_18,TUN 18,Ismael Gharbi,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Ismael Gharbi,TUN 18,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_19,TUN 19,Sayfallah Ltaief,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Sayfallah Ltaief,TUN 19,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_2,TUN 2,Bechir Ben Said,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Bechir Ben Said,TUN 2,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_20,TUN 20,Naim Sliti,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Naim Sliti,TUN 20,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_3,TUN 3,Aymen Dahmen,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Aymen Dahmen,TUN 3,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_4,TUN 4,Yan Valery,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Yan Valery,TUN 4,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_5,TUN 5,Montassar Talbi,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Montassar Talbi,TUN 5,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_6,TUN 6,Yassine Meriah,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Yassine Meriah,TUN 6,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_7,TUN 7,Ali Abdi,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Ali Abdi,TUN 7,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_8,TUN 8,Dylan Bronn,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Dylan Bronn,TUN 8,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tun_9,TUN 9,Ellyes Skhiri,TUN,Tunisia,standard,Panini FIFA World Cup 2026,player,Ellyes Skhiri,TUN 9,https://scanini.app/teams/tunisia
+panini_world_cup_2026__tur_1,TUR 1,Team Logo,TUR,Turkey,foil,Panini FIFA World Cup 2026,team logo,Team Logo,TUR 1,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_10,TUR 10,Ismail Yuksek,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Ismail Yuksek,TUR 10,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_11,TUR 11,Hakan Calhanoglu,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Hakan Calhanoglu,TUR 11,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_12,TUR 12,Orkun Kokcu,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Orkun Kokcu,TUR 12,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_13,TUR 13,Team Photo,TUR,Turkey,standard,Panini FIFA World Cup 2026,team photo,Team Photo,TUR 13,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_14,TUR 14,Arda Guler,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Arda Guler,TUR 14,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_15,TUR 15,Irfan Can Kahveci,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Irfan Can Kahveci,TUR 15,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_16,TUR 16,Yunus Akgun,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Yunus Akgun,TUR 16,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_17,TUR 17,Can Uzun,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Can Uzun,TUR 17,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_18,TUR 18,Baris Alper Yilmaz,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Baris Alper Yilmaz,TUR 18,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_19,TUR 19,Kerem Akturkoglu,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Kerem Akturkoglu,TUR 19,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_2,TUR 2,Ugurcan Cakir,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Ugurcan Cakir,TUR 2,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_20,TUR 20,Kenan Yildiz,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Kenan Yildiz,TUR 20,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_3,TUR 3,Mert Muldur,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Mert Muldur,TUR 3,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_4,TUR 4,Zeki Celik,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Zeki Celik,TUR 4,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_5,TUR 5,Abdulkerim Bardakci,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Abdulkerim Bardakci,TUR 5,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_6,TUR 6,Caglar Soyuncu,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Caglar Soyuncu,TUR 6,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_7,TUR 7,Merih Demiral,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Merih Demiral,TUR 7,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_8,TUR 8,Ferdi Kadioglu,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Ferdi Kadioglu,TUR 8,https://scanini.app/teams/turkey
+panini_world_cup_2026__tur_9,TUR 9,Kaan Ayhan,TUR,Turkey,standard,Panini FIFA World Cup 2026,player,Kaan Ayhan,TUR 9,https://scanini.app/teams/turkey
+panini_world_cup_2026__uru_1,URU 1,Team Logo,URU,Uruguay,foil,Panini FIFA World Cup 2026,team logo,Team Logo,URU 1,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_10,URU 10,Federico Valverde,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Federico Valverde,URU 10,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_11,URU 11,Giorgian De Arrascaeta,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Giorgian De Arrascaeta,URU 11,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_12,URU 12,Rodrigo Bentancur,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Rodrigo Bentancur,URU 12,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_13,URU 13,Team Photo,URU,Uruguay,standard,Panini FIFA World Cup 2026,team photo,Team Photo,URU 13,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_14,URU 14,Manuel Ugarte,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Manuel Ugarte,URU 14,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_15,URU 15,Nicolás de la Cruz,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Nicolás de la Cruz,URU 15,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_16,URU 16,Maxi Araujo,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Maxi Araujo,URU 16,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_17,URU 17,Darwin Núñez,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Darwin Núñez,URU 17,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_18,URU 18,Federico Viñas,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Federico Viñas,URU 18,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_19,URU 19,Rodrigo Aguirre,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Rodrigo Aguirre,URU 19,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_2,URU 2,Sergio Rochet,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Sergio Rochet,URU 2,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_20,URU 20,Facundo Pellistri,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Facundo Pellistri,URU 20,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_3,URU 3,Santiago Mele,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Santiago Mele,URU 3,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_4,URU 4,Ronald Araujo,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Ronald Araujo,URU 4,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_5,URU 5,José María Giménez,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,José María Giménez,URU 5,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_6,URU 6,Sebastian Caceres,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Sebastian Caceres,URU 6,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_7,URU 7,Mathias Olivera,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Mathias Olivera,URU 7,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_8,URU 8,Guillermo Varela,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Guillermo Varela,URU 8,https://scanini.app/teams/uruguay
+panini_world_cup_2026__uru_9,URU 9,Nahitan Nandez,URU,Uruguay,standard,Panini FIFA World Cup 2026,player,Nahitan Nandez,URU 9,https://scanini.app/teams/uruguay
+panini_world_cup_2026__usa_1,USA 1,Team Logo,USA,United States,foil,Panini FIFA World Cup 2026,team logo,Team Logo,USA 1,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_10,USA 10,Weston McKenny,USA,United States,standard,Panini FIFA World Cup 2026,player,Weston McKenny,USA 10,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_11,USA 11,Christian Roldan,USA,United States,standard,Panini FIFA World Cup 2026,player,Christian Roldan,USA 11,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_12,USA 12,Timothy Weah,USA,United States,standard,Panini FIFA World Cup 2026,player,Timothy Weah,USA 12,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_13,USA 13,Team Photo,USA,United States,standard,Panini FIFA World Cup 2026,team photo,Team Photo,USA 13,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_14,USA 14,Diego Luna,USA,United States,standard,Panini FIFA World Cup 2026,player,Diego Luna,USA 14,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_15,USA 15,Malik Tillman,USA,United States,standard,Panini FIFA World Cup 2026,player,Malik Tillman,USA 15,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_16,USA 16,Christian Pulisic,USA,United States,standard,Panini FIFA World Cup 2026,player,Christian Pulisic,USA 16,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_17,USA 17,Brenden Aaronson,USA,United States,standard,Panini FIFA World Cup 2026,player,Brenden Aaronson,USA 17,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_18,USA 18,Ricardo Pepi,USA,United States,standard,Panini FIFA World Cup 2026,player,Ricardo Pepi,USA 18,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_19,USA 19,Haji Wright,USA,United States,standard,Panini FIFA World Cup 2026,player,Haji Wright,USA 19,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_2,USA 2,Math Freese,USA,United States,standard,Panini FIFA World Cup 2026,player,Math Freese,USA 2,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_20,USA 20,Folarin Balogun,USA,United States,standard,Panini FIFA World Cup 2026,player,Folarin Balogun,USA 20,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_3,USA 3,Chris Richards,USA,United States,standard,Panini FIFA World Cup 2026,player,Chris Richards,USA 3,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_4,USA 4,Tim Ream,USA,United States,standard,Panini FIFA World Cup 2026,player,Tim Ream,USA 4,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_5,USA 5,Mark McKenzie,USA,United States,standard,Panini FIFA World Cup 2026,player,Mark McKenzie,USA 5,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_6,USA 6,Alex Freeman,USA,United States,standard,Panini FIFA World Cup 2026,player,Alex Freeman,USA 6,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_7,USA 7,Antonee Robinson,USA,United States,standard,Panini FIFA World Cup 2026,player,Antonee Robinson,USA 7,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_8,USA 8,Tyler Adams,USA,United States,standard,Panini FIFA World Cup 2026,player,Tyler Adams,USA 8,https://scanini.app/teams/united-states
+panini_world_cup_2026__usa_9,USA 9,Tanner Tessmann,USA,United States,standard,Panini FIFA World Cup 2026,player,Tanner Tessmann,USA 9,https://scanini.app/teams/united-states
+panini_world_cup_2026__uzb_1,UZB 1,Team Logo,UZB,Uzbekistan,foil,Panini FIFA World Cup 2026,team logo,Team Logo,UZB 1,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_10,UZB 10,Odiljon Hamrobekov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Odiljon Hamrobekov,UZB 10,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_11,UZB 11,Otabek Shukurov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Otabek Shukurov,UZB 11,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_12,UZB 12,Jamshid Iskanderov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Jamshid Iskanderov,UZB 12,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_13,UZB 13,Team Photo,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,team photo,Team Photo,UZB 13,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_14,UZB 14,Azizbek Turgunboev,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Azizbek Turgunboev,UZB 14,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_15,UZB 15,Khojimat Erkinov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Khojimat Erkinov,UZB 15,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_16,UZB 16,Eldor Shomurodov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Eldor Shomurodov,UZB 16,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_17,UZB 17,Oston Urunov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Oston Urunov,UZB 17,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_18,UZB 18,Jaloliddin Masharipov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Jaloliddin Masharipov,UZB 18,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_19,UZB 19,Igor Sergeev,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Igor Sergeev,UZB 19,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_2,UZB 2,Utkir Yusupov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Utkir Yusupov,UZB 2,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_20,UZB 20,Abbosbek Fayzullaev,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Abbosbek Fayzullaev,UZB 20,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_3,UZB 3,Farrukh Savfiev,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Farrukh Savfiev,UZB 3,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_4,UZB 4,Sherzod Nasrullaev,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Sherzod Nasrullaev,UZB 4,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_5,UZB 5,Umar Eshmurodov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Umar Eshmurodov,UZB 5,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_6,UZB 6,Husniddin Aliqulov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Husniddin Aliqulov,UZB 6,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_7,UZB 7,Rustamjon Ashurmatov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Rustamjon Ashurmatov,UZB 7,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_8,UZB 8,Khojiakbar Alijonov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Khojiakbar Alijonov,UZB 8,https://scanini.app/teams/uzbekistan
+panini_world_cup_2026__uzb_9,UZB 9,Abdukodir Khusanov,UZB,Uzbekistan,standard,Panini FIFA World Cup 2026,player,Abdukodir Khusanov,UZB 9,https://scanini.app/teams/uzbekistan
