@@ -1,0 +1,31 @@
+{
+  "summary": {
+    "total_stickers": 980,
+    "owned_unique": 120,
+    "missing_total": 860,
+    "repeated_unique": 18,
+    "duplicate_copies": 26,
+    "completion_rate": 12.24
+  },
+  "offers": [
+    {
+      "status": "offer",
+      "number": "BRA 12",
+      "name": "Luiz Henrique",
+      "team": "BRA",
+      "section": "Brazil",
+      "quantity": 2
+    }
+  ],
+  "wants": [
+    {
+      "status": "want",
+      "number": "BRA 13",
+      "name": "Team Photo",
+      "team": "BRA",
+      "section": "Brazil",
+      "quantity": 1
+    }
+  ]
+}
+
